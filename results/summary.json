@@ -1,0 +1,36 @@
+{
+  "evidence_status": "Recomputed from visually transcribed PDF inputs; not independently validated market data",
+  "frequency": "quarterly open-to-close holding-period proxies",
+  "observations_per_asset": 8,
+  "assets": {
+    "NVO": {
+      "mean_quarterly_return_pct": 9.3185319221887,
+      "sample_quarterly_sd_pct": 12.97594997624756,
+      "min_quarterly_return_pct": -8.474576271186432,
+      "max_quarterly_return_pct": 34.015748031496074
+    },
+    "LLY": {
+      "mean_quarterly_return_pct": 11.976418059916236,
+      "sample_quarterly_sd_pct": 13.413318606995443,
+      "min_quarterly_return_pct": -5.927483208649587,
+      "max_quarterly_return_pct": 36.96247523598648
+    }
+  },
+  "sample_correlation": 0.20310494858043107,
+  "portfolios": [
+    {
+      "weight_nvo": 0.8,
+      "weight_lly": 0.19999999999999996,
+      "mean_quarterly_return_pct": 9.850109149734209,
+      "sample_quarterly_sd_pct": 11.23694938449443,
+      "beta_using_unverified_source_betas": 0.20399999999999996
+    },
+    {
+      "weight_nvo": 0.5,
+      "weight_lly": 0.5,
+      "mean_quarterly_return_pct": 10.64747499105247,
+      "sample_quarterly_sd_pct": 10.23466475228795,
+      "beta_using_unverified_source_betas": 0.285
+    }
+  ]
+}
