@@ -1,4 +1,4 @@
-"""Recompute the supplied assignment's table inputs; no market-data retrieval."""
+"""Recompute the legacy quarterly research inputs; no market-data retrieval."""
 from __future__ import annotations
 
 import csv

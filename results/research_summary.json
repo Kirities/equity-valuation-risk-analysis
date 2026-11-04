@@ -1,0 +1,180 @@
+{
+  "annual_growth": {
+    "NVO": {
+      "revenue_cagr_2021_2023_pct": 28.43601387107477,
+      "rd_cagr_2021_2023_pct": 35.111511034902556,
+      "net_income_cagr_2021_2023_pct": 32.3732104097403,
+      "capex_cagr_2021_2023_pct": 101.83061188981442
+    },
+    "LLY": {
+      "revenue_cagr_2021_2023_pct": 9.773180415265358,
+      "rd_cagr_2021_2023_pct": 15.921923191402577,
+      "net_income_cagr_2021_2023_pct": -3.105533995352372,
+      "capex_cagr_2021_2023_pct": 62.2392548463572
+    }
+  },
+  "portfolio_robustness": {
+    "baseline_minimum_variance_nvo_weight": 0.5207892623352447,
+    "leave_one_out_weight_range": [
+      0.14013112035925562,
+      0.6967640254384978
+    ],
+    "leave_one_out_correlation_range": [
+      -0.04266280593573951,
+      0.5498612308598706
+    ],
+    "leave_one_out": [
+      {
+        "omitted_quarter": "2022Q1",
+        "sample_correlation": 0.1614523420375707,
+        "minimum_variance_nvo_weight": 0.5209315780763623,
+        "equal_weight_sd_pct": 10.58860265051608
+      },
+      {
+        "omitted_quarter": "2022Q2",
+        "sample_correlation": 0.22543919505897622,
+        "minimum_variance_nvo_weight": 0.5450230299277614,
+        "equal_weight_sd_pct": 10.948129571860326
+      },
+      {
+        "omitted_quarter": "2022Q3",
+        "sample_correlation": 0.0071116633367490235,
+        "minimum_variance_nvo_weight": 0.5742329211737716,
+        "equal_weight_sd_pct": 8.966507156722956
+      },
+      {
+        "omitted_quarter": "2022Q4",
+        "sample_correlation": -0.04266280593573951,
+        "minimum_variance_nvo_weight": 0.6967640254384978,
+        "equal_weight_sd_pct": 8.077044265914342
+      },
+      {
+        "omitted_quarter": "2023Q1",
+        "sample_correlation": 0.3375494405383779,
+        "minimum_variance_nvo_weight": 0.4042306441500541,
+        "equal_weight_sd_pct": 10.66981992380398
+      },
+      {
+        "omitted_quarter": "2023Q2",
+        "sample_correlation": 0.5498612308598706,
+        "minimum_variance_nvo_weight": 0.14013112035925562,
+        "equal_weight_sd_pct": 10.289334510480032
+      },
+      {
+        "omitted_quarter": "2023Q3",
+        "sample_correlation": 0.19041846093008802,
+        "minimum_variance_nvo_weight": 0.5243665892465937,
+        "equal_weight_sd_pct": 10.902691462188772
+      },
+      {
+        "omitted_quarter": "2023Q4",
+        "sample_correlation": 0.22488149536533653,
+        "minimum_variance_nvo_weight": 0.530088327356062,
+        "equal_weight_sd_pct": 11.035661097609731
+      }
+    ],
+    "correlation_stress": [
+      {
+        "correlation": 0.0,
+        "weight_nvo": 0.5,
+        "quarterly_sd_pct": 9.33129671909067,
+        "reduction_vs_weighted_standalone_pct": 29.279610841385896
+      },
+      {
+        "correlation": 0.0,
+        "weight_nvo": 0.8,
+        "quarterly_sd_pct": 10.721793806318109,
+        "reduction_vs_weighted_standalone_pct": 17.925085715847487
+      },
+      {
+        "correlation": 0.0,
+        "weight_nvo": 0.5207892623352447,
+        "quarterly_sd_pct": 9.32650426687026,
+        "reduction_vs_weighted_standalone_pct": 29.26718928486003
+      },
+      {
+        "correlation": 0.20310494858043107,
+        "weight_nvo": 0.5,
+        "quarterly_sd_pct": 10.234664752287951,
+        "reduction_vs_weighted_standalone_pct": 22.433130573487038
+      },
+      {
+        "correlation": 0.20310494858043107,
+        "weight_nvo": 0.8,
+        "quarterly_sd_pct": 11.23694938449443,
+        "reduction_vs_weighted_standalone_pct": 13.981589815291262
+      },
+      {
+        "correlation": 0.20310494858043107,
+        "weight_nvo": 0.5207892623352447,
+        "quarterly_sd_pct": 10.228801955260781,
+        "reduction_vs_weighted_standalone_pct": 22.424105340927813
+      },
+      {
+        "correlation": 0.6,
+        "weight_nvo": 0.5,
+        "quarterly_sd_pct": 11.802044900679936,
+        "reduction_vs_weighted_standalone_pct": 10.554209841388683
+      },
+      {
+        "correlation": 0.6,
+        "weight_nvo": 0.8,
+        "quarterly_sd_pct": 12.180909993390943,
+        "reduction_vs_weighted_standalone_pct": 6.755608094103616
+      },
+      {
+        "correlation": 0.6,
+        "weight_nvo": 0.5207892623352447,
+        "quarterly_sd_pct": 11.79442999947587,
+        "reduction_vs_weighted_standalone_pct": 10.550281137023532
+      },
+      {
+        "correlation": 0.9,
+        "weight_nvo": 0.5,
+        "quarterly_sd_pct": 12.860631653485836,
+        "reduction_vs_weighted_standalone_pct": 2.5313519931943307
+      },
+      {
+        "correlation": 0.9,
+        "weight_nvo": 0.8,
+        "quarterly_sd_pct": 12.84847933368133,
+        "reduction_vs_weighted_standalone_pct": 1.6453907766641684
+      },
+      {
+        "correlation": 0.9,
+        "weight_nvo": 0.5207892623352447,
+        "quarterly_sd_pct": 12.851888094705386,
+        "reduction_vs_weighted_standalone_pct": 2.5304506465409715
+      },
+      {
+        "correlation": 1.0,
+        "weight_nvo": 0.5,
+        "quarterly_sd_pct": 13.194634291621501,
+        "reduction_vs_weighted_standalone_pct": -2.220446049250313e-14
+      },
+      {
+        "correlation": 1.0,
+        "weight_nvo": 0.8,
+        "quarterly_sd_pct": 13.063423702397136,
+        "reduction_vs_weighted_standalone_pct": -2.220446049250313e-14
+      },
+      {
+        "correlation": 1.0,
+        "weight_nvo": 0.5207892623352447,
+        "quarterly_sd_pct": 13.185541720419675,
+        "reduction_vs_weighted_standalone_pct": 0.0
+      }
+    ]
+  },
+  "normalized_valuation_baseline": {
+    "value": 24.1011664894084,
+    "explicit_pv": 5.724575018161946,
+    "terminal_pv": 18.376591471246453,
+    "terminal_share": 0.7624772634686503,
+    "effective_discount_sensitivity_years": 15.025338738576501,
+    "discount_rate_plus_100bp_value_change_pct": -13.135436869710448,
+    "terminal_growth_minus_100bp_value_change_pct": -10.17870133271257
+  },
+  "valuation_scope": "Hypothetical D0=1; five years at 15% dividend growth; terminal g=3%; r=10%. No company target prices.",
+  "cash_metric_scope": "CFO less tangible capex is a deliberately narrow cash measure, not FCFE or harmonized company-defined free cash flow."
+}

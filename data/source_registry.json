@@ -1,0 +1,21 @@
+{
+  "checked_on": "2026-11-05",
+  "NVO_AR2023": {
+    "title": "Novo Nordisk Annual Report 2023",
+    "url": "https://www.sec.gov/Archives/edgar/data/353278/000162828024002635/nvo-20231231_d2.htm",
+    "locations": ["Income statement, printed page 51", "Cash flow statement, printed page 52", "Financial highlights and note 4.1"],
+    "basis": "2021-2023 figures as presented in the 2023 report; IFRS; per-share comparatives restated for 2023 split"
+  },
+  "LLY_10K2023": {
+    "title": "Eli Lilly and Company 2023 Form 10-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947824000065/lly-20231231.htm",
+    "locations": ["Item 8, Consolidated Statements of Operations, printed page 57", "Consolidated Statements of Cash Flows, printed page 62"],
+    "basis": "2021-2023 figures as presented in the 2023 filing; US GAAP; acquired IPR&D kept separate from R&D expense"
+  },
+  "LEGACY_QUARTERLY": {
+    "title": "User-supplied 2024 research source",
+    "sha256": "5ba30a1a20ec1cd03599be1fd65d41d6ca8dda1d62b45e5479772e245fea0b3e",
+    "locations": ["Physical PDF pages 10 and 11"],
+    "basis": "Visually transcribed open-to-close quarterly inputs; market prices and cash-dividend payment histories not independently validated"
+  }
+}

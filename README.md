@@ -1,59 +1,75 @@
-# Novo Nordisk and Eli Lilly: Risk, Valuation, and Evidence Quality
+<p align="center"><img src="figures/cover.svg" alt="Pharmaceutical Innovation and Equity Risk" width="100%"></p>
 
-[简体中文](README.zh-CN.md)
+# Pharmaceutical Innovation and Equity Risk
 
-A reproducible methodological reassessment of a 2024 undergraduate group assignment comparing Novo Nordisk's US-listed ADR (NVO) with Eli Lilly (LLY) over 2022–2023. The project connects return measurement, asset risk, equity valuation, and portfolio construction through a common question: **which conclusions survive when definitions, calculation periods, and evidence quality are made consistent?**
+### Growth quality, valuation duration, and portfolio resilience in Novo Nordisk and Eli Lilly
 
-This is an educational case study and an audit of supplied inputs. It is not a new market-data study or a current stock recommendation. Original group authorship is retained in [the research note](docs/en/research-note.md#authorship-and-provenance).
+[简体中文](README.zh-CN.md) · [Research paper](docs/en/research-note.md) · [Methods](docs/en/methodology.md) · [Data and results](docs/en/data-guide.md)
 
-## Main findings
+Therapeutic innovation creates commercial opportunity, but its translation into shareholder value depends on reinvestment, cash conversion, the duration of expected growth, and the way risks combine in a portfolio. This comparative research project examines those links through Novo Nordisk and Eli Lilly during a period of expanding diabetes and obesity treatment opportunities.
 
-The assignment used different return denominators for the two stocks. All eight reported NVO returns are consistent, within rounding, with division by the ending price; LLY uses the beginning price. Recomputing both with the beginning-price denominator changes NVO's arithmetic mean quarterly return from the reported **7.48% to 9.32%**. LLY remains approximately **11.98%**.
+The study combines a **2021–2023 financial-statement panel**, a **2022–2023 quarterly return input panel**, and **explicit valuation and correlation scenarios**. Its central argument is that business growth, valuation exposure, and portfolio risk should be studied together: none is a sufficient substitute for the others.
 
-| Series | Mean quarterly return | Sample quarterly standard deviation |
+## Research architecture
+
+![Research framework](figures/research-framework.png)
+
+| Research question | Analysis | Principal result |
+|---|---|---|
+| How does growth translate into financial capacity? | Revenue growth, R&D intensity, margins, operating cash flow, tangible reinvestment | The two firms display materially different growth and cash-conversion paths in the reported accounts. |
+| How much value rests on the distant future? | Two-stage dividend valuation, terminal contribution, discount-rate and growth shocks | In the normalized base scenario, 76.2% of value lies in the terminal component; a 100 bp increase in the required return reduces value by 13.1%. |
+| How robust is diversification within a shared industry? | Sample covariance, correlation stress, and leave-one-quarter-out allocation estimates | The equal-weight proxy reduces sample volatility, but the estimated minimum-variance NVO weight ranges from 14.0% to 69.7% after deleting one quarter. |
+
+The valuation results are hypothetical normalized scenarios, not company price targets. Quarterly return results remain conditional on legacy inputs whose price and dividend histories have not been independently reconstructed. Annual financial inputs were checked against the companies' 2023 filings. The [data guide](docs/en/data-guide.md) makes these evidence distinctions explicit.
+
+## Growth is only the beginning
+
+![Financial fundamentals](figures/fundamentals.png)
+
+| Reported-account metric | Novo Nordisk | Eli Lilly |
 |---|---:|---:|
-| NVO | 9.32% | 12.98% |
-| LLY | 11.98% | 13.41% |
-| 80% NVO / 20% LLY | 9.85% | 11.24% |
-| 50% NVO / 50% LLY | 10.65% | 10.23% |
+| Revenue CAGR, 2021–2023 | 28.44% | 9.77% |
+| R&D / revenue, 2023 | 13.97% | 27.29% |
+| Net income / revenue, 2023 | 36.03% | 15.36% |
+| Operating cash flow / revenue, 2023 | 46.89% | 12.43% |
+| Tangible capex / revenue, 2023 | 11.11% | 10.10% |
 
-These are calculations from **eight observations per asset transcribed from the PDF**, not independently verified historical returns. Portfolio rows assume constant weights reset each quarter and exclude costs. Their sample correlation is **0.203**. This small, unverified sample does not support the source's inference of high correlation or its categorical rejection of a two-stock portfolio. The computed standard deviations are close; a strong claim that NVO is intrinsically safer is also unsupported.
+Growth is measured within each company's reporting currency; DKK and USD revenue amounts are not compared directly. The ratios preserve reported IFRS and US GAAP treatments rather than claiming complete accounting harmonization. Sources: [Novo Nordisk 2023 report](https://www.sec.gov/Archives/edgar/data/353278/000162828024002635/nvo-20231231_d2.htm), [Lilly 2023 Form 10-K](https://www.sec.gov/Archives/edgar/data/59478/000005947824000065/lly-20231231.htm).
 
-![Reported and recomputed returns](figures/return-audit.png)
+## Read the project
 
-## Research materials
-
-| Material | Purpose |
+| Material | What it develops |
 |---|---|
-| [Research note](docs/en/research-note.md) | Integrated argument, equations, findings, and limitations |
-| [Correction and evidence register](docs/en/corrections.md) | Traceable decisions about the source's substantive errors |
-| [Source inputs](data/source_quarterly.csv) | Sixteen visually transcribed rows, with physical PDF page numbers |
-| [Recomputed rows](results/recomputed_quarterly.csv) | Source values, corrected returns, and differences in percentage points |
-| [Machine-readable summary](results/summary.json) | Returns, dispersion, correlation, and conditional portfolios |
-| [References](docs/en/references.md) | Verified methodology and corporate-action sources |
+| [Research paper](docs/en/research-note.md) | Motivation, questions, findings, interpretation, and contribution |
+| [Industry and transmission mechanisms](docs/en/industry-framework.md) | Innovation, access, production capacity, competition, and the path to equity risk |
+| [Methodology and model specification](docs/en/methodology.md) | Accounting metrics, two-stage valuation, duration, covariance, and stability diagnostics |
+| [Data and reproduction guide](docs/en/data-guide.md) | Sources, units, source vintages, output dictionary, and execution |
+| [Structured research results](results/research_summary.json) | Financial growth, allocation sensitivity, and valuation scenarios |
+| [Provenance and contributions](docs/en/provenance.md) | Research origins, original team, and subsequent development |
 
-## Reproduce
+Eight analytical figures are available in PNG and SVG. Five support the expanded research framework; three retain the earlier measurement and model diagnostics. Source corrections remain available as a [technical appendix](docs/en/corrections.md).
 
-Use Python 3.10 or later for calculations and tests; these use only the standard library:
+## Reproduce the research
+
+The numerical analyses and 15 checks use Python's standard library (Python 3.10+):
 
 ```bash
 python src/analysis.py
+python src/research.py
 python -m unittest discover -s tests -v
 ```
 
-To regenerate the three figures in PNG and SVG, use Python 3.11 or later and install the plotting dependency:
+To regenerate every numerical artifact and figure (Python 3.11+):
 
 ```bash
 python -m pip install -r requirements.txt
-python src/figures.py
+python src/build.py
 ```
 
-Run commands from the repository root. No credentials, API keys, network data downloads, or original PDF are required. The figure dependency is pinned; transitive dependencies are not locked. The publication run used Python 3.14 and Matplotlib 3.11.2, regenerated all outputs, and passed eight financial checks.
+The publication environment used Python 3.14 and Matplotlib 3.11.2. No API keys or live data services are required. Plotting dependencies are pinned at the top level, not fully transitively locked.
 
-## Interpretation and limits
+## Research scope
 
-The original comparison and stock-selection question remain the organizing contribution. This edition adds an explicit arithmetic audit, reproducible calculations, and a qualified interpretation. The source's CAPM outputs are not accepted as validated expected returns, its negative Gordon values are rejected outside the model's domain, and its price-change-based “EPS” is not used for P/E analysis.
+This is a comparative financial research project with descriptive evidence and model-based scenario analysis. Three years of financial statements and eight quarterly return observations support mechanism-based interpretation and sensitivity analysis, not causal identification or an out-of-sample trading claim. Current prices and post-2023 business developments are outside the study window. The [research paper](docs/en/research-note.md) discusses accounting comparability, market-input validation, and extensions.
 
-Historical extraction dates, dividend payment details, price adjustment settings, and the source beta estimation window are unavailable. Novo Nordisk's September 2023 ADR split makes adjustment consistency particularly important ([issuer announcement](https://www.novonordisk.com/news-and-media/news-and-ir-materials/news-details.html?id=166312)). Consecutive source quarter openings also differ from preceding closings. The outputs therefore describe open-to-close proxies rather than a verified continuous buy-and-hold backtest. Detailed limitations and the proposed validation design appear in the research note.
-
-The unmodified source PDF is retained locally and excluded from publication because it contains student identifiers, signatures, and administrative records. Author names and contribution context are documented without those details. No broad reuse license is asserted for the jointly authored source material.
+Research team: Zhang Yujin, Cao Zijin, Chen Erduo, Dai Huangcheng, Deng Jicheng, Li Yingqi, and Xie Yangxi. Original contributions and subsequent AI-assisted development are documented in [provenance](docs/en/provenance.md). No institutional endorsement or peer-reviewed publication status is asserted.

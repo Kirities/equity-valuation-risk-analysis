@@ -31,6 +31,8 @@ Page numbers below are physical PDF pages. The uploaded source is preserved loca
 
 **Not completed:** independent market-data reconstruction, validated beta/CAPM estimates, accounting-based relative valuation, causal attribution, out-of-sample backtesting, and statistical inference.
 
-## Local verification record
+## Initial-edition verification record
 
 The publication run regenerated `results/recomputed_quarterly.csv`, `results/summary.json`, and three figures in both PNG and SVG; eight financial checks passed. The checks include a known holding-period example, a material source correction, invalid Gordon domains, independent portfolio covariance identities, and cross-company denominator consistency. They establish arithmetic behavior, not the authenticity of market inputs. Figure images were reviewed for readable labels and correct scenario/evidence descriptions.
+
+The expanded edition adds seven checks, bringing the current total to fifteen, and five new analytical figures. See the [methods supplement](methodology.md) for the current verification scope.
