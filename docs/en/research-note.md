@@ -40,7 +40,7 @@ The portfolio design is situated in the covariance framework of [Markowitz (1952
 
 The financial panel contains six company-year records from 2021 through 2023. Each company's 2023 filing supplies all three comparison years, reducing inconsistency from mixing report vintages. Novo Nordisk amounts are in DKK million under IFRS; Lilly amounts are in USD million under US GAAP. We compare within-company growth and dimensionless ratios, without converting monetary totals or claiming complete accounting equivalence. Inputs and statement locations are in the [source registry](../../data/source_registry.json).
 
-The market panel contains eight quarterly opening-price, closing-price, and cash-dividend inputs for each US-listed security. It is inherited from earlier team research, with reproducible arithmetic corrections documented in the [measurement appendix](corrections.md). Historical price adjustment and dividend-payment settings have not been independently reconstructed. Its outputs are consequently conditional return proxies, analytically separate from the filing-based accounting evidence.
+The market panel contains eight quarterly opening-price, closing-price, and cash-dividend inputs for each US-listed security. It is reconstructed from the supplied research record, with reproducible arithmetic corrections documented in the [measurement appendix](corrections.md). Historical price adjustment and dividend-payment settings have not been independently reconstructed. Its outputs are consequently conditional return proxies, analytically separate from the filing-based accounting evidence.
 
 The scenario layer contains 27 combinations of early dividend growth, terminal growth, and the required return; additional figures use explicitly labelled stress grids. Scenario values represent a standardized dividend stream with current dividend equal to one. No scenario is calibrated as a company-specific fair value. This separation permits substantive model analysis without assigning false precision to uncertain cash-flow inputs.
 
@@ -52,7 +52,7 @@ Revenue increased from DKK 140,800 million to DKK 232,261 million for Novo Nordi
 
 Both firms therefore increased research expense faster than reported revenue over this short interval. That result describes resource commitment, not measured research productivity. Research intensity can rise because spending expands, because revenue grows more slowly, or because portfolio composition changes. Higher expenditure alone does not establish a superior pipeline or a higher probability of future clinical success.
 
-![Growth quality](../../figures/fundamentals.png)
+![Annual revenue, research intensity, net margin, and tangible capex for both firms, 2021–2023](../../figures/fundamentals.png)
 
 *Figure 2. Revenue is indexed separately within each reporting currency. Expense and margin ratios preserve reported accounting treatments. Source: the companies' 2023 filings; calculations in `financial_metrics.csv`.*
 
@@ -106,7 +106,7 @@ The base scenario sets $D_0=1$, $N=5$, $g_H=15\%$, $g_T=3\%$, and $r=10\%$. Thes
 
 The terminal component accounts for 76.25% of base value. A local finite-difference calculation gives a discount-rate sensitivity of approximately 15.03 years, defined as $-P^{-1}\partial P/\partial r$ under fixed dividend-growth assumptions. This is a model sensitivity, not an empirically estimated stock duration or a bond's maturity.
 
-![Valuation regimes](../../figures/valuation-regimes.png)
+![A labelled valuation heatmap and stacked scenario bars show terminal-value and discount-rate sensitivity](../../figures/valuation-regimes.png)
 
 *Figure 4. Hypothetical two-stage dividend scenarios. The left panel varies terminal growth and required return while retaining 15% early growth; the right decomposes selected values. None is a company target price.*
 
@@ -144,7 +144,7 @@ The comparison denominator is the weighted average of standalone standard deviat
 
 The long-only sample minimum-variance NVO weight is 52.08%. Re-estimating the covariance matrix after omitting each quarter moves that weight between 14.01% and 69.68%. Sample correlation likewise varies from -0.043 to 0.550. These are diagnostic ranges across eight deletion exercises, not confidence intervals.
 
-![Portfolio robustness](../../figures/portfolio-robustness.png)
+![Correlation stress increases portfolio volatility; quarter deletions produce widely differing NVO weights](../../figures/portfolio-robustness.png)
 
 *Figure 5. Left: covariance-regime stress with marginal volatilities fixed. Right: minimum-variance NVO allocations obtained after deleting the indicated quarter. Each deletion uses seven paired observations.*
 
@@ -172,6 +172,6 @@ Three extensions follow directly: reconstruct daily total-return histories and c
 
 Novo Nordisk and Eli Lilly illustrate why innovation-led equity analysis benefits from a joint study of growth quality, valuation duration, and portfolio resilience. Their reported accounts exhibit different reinvestment and cash-conversion patterns. A transparent two-stage model demonstrates substantial dependence on terminal assumptions and required returns. The return panel supports sample diversification while exposing considerable fragility in estimated optimal weights. The research outcome is a coherent analytical framework with reproducible evidence and explicit boundaries, rather than a single stock ranking detached from its assumptions.
 
-## Research materials and attribution
+## Research materials
 
-The [methods supplement](methodology.md) defines every implemented calculation. The [industry framework](industry-framework.md) develops the economic channels; the [data guide](data-guide.md) documents input status and reproduction. Original team authorship and the development history are retained in [provenance](provenance.md), with source arithmetic changes in the [technical appendix](corrections.md). The project is an independent research presentation and makes no claim of institutional endorsement, peer review, or publication acceptance.
+The [methods supplement](methodology.md) defines every implemented calculation. The [industry framework](industry-framework.md) develops the economic channels; the [data guide](data-guide.md) documents input status and reproduction. Source identities, report vintages, and transformation history appear in [data provenance](provenance.md), with arithmetic changes in the [technical appendix](corrections.md). The [figure guide](figure-guide.md) provides display descriptions and numerical data links.

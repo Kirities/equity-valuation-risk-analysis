@@ -1,0 +1,88 @@
+[
+  {
+    "id": "Markowitz1952",
+    "doi": "10.1111/j.1540-6261.1952.tb01525.x",
+    "metadata_endpoint": "https://api.crossref.org/works/10.1111/j.1540-6261.1952.tb01525.x",
+    "checked_on": "2026-11-05",
+    "title": "Portfolio Selection",
+    "registered_title": "PORTFOLIO SELECTION*",
+    "author": [
+      {
+        "given": "Harry",
+        "family": "Markowitz"
+      }
+    ],
+    "journal": "The Journal of Finance",
+    "volume": "7",
+    "issue": "1",
+    "pages": "77-91",
+    "bibliographic_year": 1952,
+    "published_print": {
+      "date-parts": [
+        [
+          1952,
+          3
+        ]
+      ]
+    },
+    "published_online": {
+      "date-parts": [
+        [
+          2012,
+          4,
+          30
+        ]
+      ]
+    },
+    "title_normalization": "Remove footnote marker and normalize capitalization",
+    "verification_scope": "Crossref bibliographic metadata retrieved and checked; no full-text or human-review certification",
+    "publisher_check": "Wiley page returned HTTP 403 during this refresh; Crossref issue fields support the bibliography"
+  },
+  {
+    "id": "DeMiguel2009",
+    "doi": "10.1093/rfs/hhm075",
+    "metadata_endpoint": "https://api.crossref.org/works/10.1093/rfs/hhm075",
+    "checked_on": "2026-11-05",
+    "title": "Optimal Versus Naive Diversification: How Inefficient is the 1/\n                    <i>N</i>\n                    Portfolio Strategy?",
+    "registered_title": "Optimal Versus Naive Diversification: How Inefficient is the 1/\n                    <i>N</i>\n                    Portfolio Strategy?",
+    "author": [
+      {
+        "given": "Victor",
+        "family": "DeMiguel"
+      },
+      {
+        "given": "Lorenzo",
+        "family": "Garlappi"
+      },
+      {
+        "given": "Raman",
+        "family": "Uppal"
+      }
+    ],
+    "journal": "Review of Financial Studies",
+    "volume": "22",
+    "issue": "5",
+    "pages": "1915-1953",
+    "bibliographic_year": 2009,
+    "published_print": {
+      "date-parts": [
+        [
+          2009,
+          5
+        ]
+      ]
+    },
+    "published_online": {
+      "date-parts": [
+        [
+          2007,
+          12,
+          3
+        ]
+      ]
+    },
+    "title_normalization": "None",
+    "verification_scope": "Crossref bibliographic metadata retrieved and checked; no full-text or human-review certification",
+    "publisher_check": "Oxford publisher page checked: May 2009 issue; online-first date 3 December 2007"
+  }
+]

@@ -38,7 +38,7 @@ $$
 
 The total is the explicit dividend present value plus $PV_T$; terminal share is $PV_T/P_0$. Valid inputs require positive current dividend, growth rates above -100%, positive integer $N$, and a discount rate greater than terminal growth. The implementation rejects an inadmissible terminal domain rather than returning a negative fair value.
 
-The core 27 scenarios use $g_H\in\{8\%,15\%,22\%\}$, $r\in\{8\%,10\%,12\%\}$, and $g_T\in\{2\%,3\%,4\%\}$. The valuation heatmap separately uses a denser rate/terminal-growth display at fixed early growth, while the decomposition figure adds selected one-factor shocks. The 27-row CSV is the core design, not a claim to contain every display-grid cell. Each displayed cell is calculated with the same tested function.
+The core 27 scenarios use $g_H\in\{8\%,15\%,22\%\}$, $r\in\{8\%,10\%,12\%\}$, and $g_T\in\{2\%,3\%,4\%\}$. The valuation heatmap separately uses a denser rate/terminal-growth display at fixed early growth, while the decomposition figure adds selected one-factor shocks. The 27-row CSV is the core design. All 25 heatmap cells and four selected decompositions are separately exported as `valuation_heatmap.csv` and `valuation_decomposition.csv`; every cell uses the same tested function.
 
 Normalization sets $D_0=1$. Therefore $P_0$ is a multiple of the current dividend, not a currency amount. A company price target would require an independently validated dividend and payout model. A change in a growth input here does not automatically revise the reinvestment needed to generate it; the exercise is comparative statics, not a full forecast.
 

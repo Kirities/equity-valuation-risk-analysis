@@ -24,7 +24,7 @@
 
 ## 从增长进入价值分析
 
-![财务基本面](figures/fundamentals.png)
+![四面板展示 NVO 更快的收入指数增长及 LLY 更高的研发强度](figures/fundamentals.png)
 
 | 报表指标 | 诺和诺德 | 礼来 |
 |---|---:|---:|
@@ -45,7 +45,7 @@
 | [方法与模型设定](docs/zh-CN/methodology.md) | 财务指标、多阶段估值、久期、协方差与稳定性诊断 |
 | [数据与复现说明](docs/zh-CN/data-guide.md) | 数据来源、单位、报告版本、输出字典及运行方式 |
 | [结构化研究结果](results/research_summary.json) | 财务增长、配置敏感性与估值情景 |
-| [来源与贡献](docs/zh-CN/provenance.md) | 研究起点、原团队及后续扩展 |
+| [数据来源](docs/zh-CN/provenance.md) | 来源标识、报告版本、数据变换与证据状态 |
 
 项目包含八张分析图，均提供 PNG 和 SVG。五张服务于扩展后的研究框架，三张保留前期指标与模型诊断。早期数据修正单列于[技术附录](docs/zh-CN/corrections.md)。
 
@@ -72,4 +72,4 @@ python src/build.py
 
 本项目是一项结合描述性证据与模型情景分析的比较财务研究。三年财务报表和八个季度收益观察值可以支持机制解释及敏感性分析，尚不足以进行因果识别或宣称样本外交易表现。当前股价及 2023 年以后的业务变化不属于研究窗口。[研究正文](docs/zh-CN/research-note.md)讨论会计可比性、行情验证和后续扩展。
 
-研究团队：Zhang Yujin、Cao Zijin、Chen Erduo、Dai Huangcheng、Deng Jicheng、Li Yingqi、Xie Yangxi。原贡献与后续 AI 辅助研究扩展见[来源说明](docs/zh-CN/provenance.md)。项目不宣称机构背书或同行评审发表状态。
+来源标识与变换历史见[数据来源](docs/zh-CN/provenance.md)。[图表指南](docs/zh-CN/figure-guide.md)连接各图的数值数据与生成代码，所引研究附有机器可读的[文献书目](references/literature.bib)。

@@ -1,22 +1,17 @@
 """Publication figures for the comparative pharmaceutical equity study."""
 from pathlib import Path
-import statistics
+import math
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 from matplotlib.patches import FancyBboxPatch, FancyArrowPatch
-from matplotlib.colors import LinearSegmentedColormap
+from matplotlib.colors import LinearSegmentedColormap, to_hex
 from analysis import compute, portfolio_sd
-from research import fundamentals, robustness, two_stage_value
+from research import fundamentals, robustness, valuation_display_data, figure_curve_data
+from plot_style import STYLE, COLORS, MARKERS, LINESTYLES, NAVY, TEAL, GOLD, RED, contrast_ratio
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "figures"
-NAVY, TEAL, GOLD, RED = "#182d48", "#187d8d", "#bf904a", "#b65963"
-COLORS = {"NVO": TEAL, "LLY": GOLD}
-plt.rcParams.update({"font.family": "DejaVu Sans", "font.size": 10,
-                     "axes.titlesize": 12, "axes.labelcolor": NAVY,
-                     "text.color": NAVY, "axes.edgecolor": "#cad2dc",
-                     "svg.hashsalt": "pharma-research-v2"})
 
 
 def polish(ax):
@@ -43,7 +38,7 @@ def draw_fundamentals():
         for s in COLORS:
             data = [r for r in panel if r["symbol"] == s]
             x, y = [r["year"] for r in data], [r[field] for r in data]
-            ax.plot(x, y, marker="o", color=COLORS[s], label=s, linewidth=2.5, markersize=6)
+            ax.plot(x, y, marker=MARKERS[s], linestyle=LINESTYLES[s], color=COLORS[s], label=s, linewidth=2.5, markersize=6)
             ax.annotate(f"{y[-1]:.1f}", (x[-1], y[-1]), xytext=(7, 0), textcoords="offset points", va="center", color=COLORS[s], weight="bold")
         ax.set(title=title, ylabel=label, xticks=[2021, 2022, 2023], xlim=(2020.9, 2023.45))
         polish(ax)
@@ -62,7 +57,8 @@ def draw_cashflow():
         row = next(r for r in panel if r["symbol"] == s and r["year"] == 2023)
         x = [i + (j - .5) * .32 for i in range(len(metrics))]
         y = [row[key] for key, _ in metrics]
-        bars = ax.bar(x, y, width=.29, color=COLORS[s], label=s)
+        bars = ax.bar(x, y, width=.29, color=COLORS[s], label=s,
+                      hatch="///" if s == "LLY" else "", edgecolor=NAVY, linewidth=.6)
         ax.bar_label(bars, labels=[f"{v:.1f}%" for v in y], padding=5, fontsize=10)
     ax.set(xticks=range(len(metrics)), xticklabels=[label for _, label in metrics],
            ylabel="Share of revenue (%)", ylim=(0, 55), title="Earnings, cash generation, and reinvestment | 2023")
@@ -74,13 +70,15 @@ def draw_cashflow():
 
 def draw_robustness():
     result = robustness()
-    rows, s = compute()
-    a, b = [s["assets"][k]["sample_quarterly_sd_pct"] for k in COLORS]
+    _, s = compute()
+    curves, _ = figure_curve_data()
     fig, axes = plt.subplots(1, 2, figsize=(12, 5), layout="constrained", gridspec_kw={"width_ratios": [1.05, 1]})
-    weights = [i / 100 for i in range(101)]
-    for corr, color, label in [(s["sample_correlation"], TEAL, "Sample correlation: 0.203"),
-                               (.6, GOLD, "Stress: correlation 0.60"), (.9, RED, "Stress: correlation 0.90")]:
-        axes[0].plot(weights, [portfolio_sd(w, a, b, corr) for w in weights], color=color, label=label, lw=2.2)
+    for corr, color, style, label in [(s["sample_correlation"], TEAL, "-", "Sample correlation: 0.203"),
+                                      (.6, GOLD, "--", "Stress: correlation 0.60"),
+                                      (.9, RED, ":", "Stress: correlation 0.90")]:
+        selected = [r for r in curves if r["correlation"] == corr]
+        axes[0].plot([r["weight_nvo"] for r in selected], [r["quarterly_sd_pct"] for r in selected],
+                     color=color, linestyle=style, label=label, lw=2.2)
     axes[0].set(xlabel="NVO weight", ylabel="Quarterly volatility (%)", title="01  Correlation regime sensitivity", xlim=(0, 1))
     axes[0].legend(frameon=False, fontsize=9, loc="lower left")
     d = result["leave_one_out"]
@@ -99,28 +97,31 @@ def draw_robustness():
 
 
 def draw_valuation():
+    heatmap, values = valuation_display_data()
     rates = [.08, .09, .10, .11, .12]
     growths = [.01, .02, .03, .04, .05]
-    grid = [[two_stage_value(1, .15, g, r)["value"] for g in growths] for r in rates]
+    grid = [[next(row["value"] for row in heatmap if row["discount_rate"] == r and row["terminal_growth"] == g)
+             for g in growths] for r in rates]
     fig, axes = plt.subplots(1, 2, figsize=(12, 5), layout="constrained")
     cmap = LinearSegmentedColormap.from_list("pharma", ["#f0f4f6", "#8bbcc2", TEAL, NAVY])
-    im = axes[0].imshow(grid, cmap=cmap, aspect="auto", vmin=12, vmax=50)
+    all_values = [row["value"] for row in heatmap]
+    im = axes[0].imshow(grid, cmap=cmap, aspect="auto", interpolation="nearest",
+                        vmin=math.floor(min(all_values) / 5) * 5, vmax=math.ceil(max(all_values) / 5) * 5)
     for i, line in enumerate(grid):
         for j, value in enumerate(line):
-            axes[0].text(j, i, f"{value:.1f}", ha="center", va="center", color="white" if value > 30 else NAVY)
+            background = to_hex(im.cmap(im.norm(value)))
+            foreground = max((NAVY, "#ffffff"), key=lambda color: contrast_ratio(color, background))
+            axes[0].text(j, i, f"{value:.1f}", ha="center", va="center", color=foreground)
     axes[0].set(xticks=range(5), xticklabels=[f"{g:.0%}" for g in growths], yticks=range(5), yticklabels=[f"{r:.0%}" for r in rates],
                 xlabel="Terminal dividend growth", ylabel="Required equity return", title="01  Value / current dividend D0")
     fig.colorbar(im, ax=axes[0], shrink=.8, label="Normalized value (x)")
-    base = two_stage_value(1, .15, .03, .10)
-    scenarios = [("Base", .15, .03, .10), ("r + 100 bp", .15, .03, .11),
-                 ("Terminal g - 100 bp", .15, .02, .10), ("Early g - 500 bp", .10, .03, .10)]
-    values = [two_stage_value(1, h, g, r) for _, h, g, r in scenarios]
-    axes[1].barh(range(4), [v["explicit_pv"] for v in values], color=GOLD, label="Years 1-5")
+    axes[1].barh(range(4), [v["explicit_pv"] for v in values], color=GOLD, label="Years 1-5",
+                 hatch="///", edgecolor=NAVY, linewidth=.5)
     axes[1].barh(range(4), [v["terminal_pv"] for v in values], left=[v["explicit_pv"] for v in values], color=TEAL, label="Terminal component")
-    axes[1].set(yticks=range(4), yticklabels=[s[0] for s in scenarios], xlabel="Value / current dividend D0", title="02  Where valuation risk resides", xlim=(0, 28))
+    axes[1].set(yticks=range(4), yticklabels=[s["scenario"] for s in values], xlabel="Value / current dividend D0", title="02  Where valuation risk resides", xlim=(0, 28))
     for i, v in enumerate(values): axes[1].text(v["value"] + .4, i, f"{v['value']:.1f}", va="center", fontsize=9)
     axes[1].invert_yaxis()
-    axes[1].set_xlabel("Value / current dividend D0\nGold: years 1-5; teal: terminal component")
+    axes[1].set_xlabel("Value / current dividend D0\nHatched: years 1-5; solid: terminal component")
     polish(axes[1])
     fig.suptitle("Innovation value is sensitive to the distant future", fontsize=17, weight="bold")
     fig.supxlabel("Hypothetical dividends: D0 = 1, five-year high-growth stage (base 15%), terminal growth 3%, required return 10%", fontsize=9)
@@ -148,11 +149,12 @@ def draw_framework():
 
 
 def main():
-    draw_fundamentals()
-    draw_cashflow()
-    draw_robustness()
-    draw_valuation()
-    draw_framework()
+    with plt.rc_context(STYLE):
+        draw_fundamentals()
+        draw_cashflow()
+        draw_robustness()
+        draw_valuation()
+        draw_framework()
 
 
 if __name__ == "__main__":

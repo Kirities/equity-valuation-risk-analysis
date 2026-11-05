@@ -63,8 +63,14 @@ python src/build.py
 
 `src/build.py` rebuilds the numerical outputs and both figure sets. The repository cover is a hand-authored conceptual SVG, not an empirical chart. The publication run used Python 3.14 and Matplotlib 3.11.2; top-level plotting versions are pinned, while platform and transitive dependencies are not fully locked. The calculation modules require no API credentials or network access.
 
-## 6. Source handling and research attribution
+## 6. Source handling
 
-The original source PDF, signatures, student identifiers, administrative pages, and working extraction/rendering files remain outside the public Git tree. Its SHA-256 fingerprint is recorded in the registry and provenance note. Public inputs contain only the analytical records needed for this study. Original team contributions and subsequent AI-assisted restructuring, translation, code, figures, and analytical extensions are distinguished in [provenance](provenance.md).
+The supplied PDF and working extraction/rendering files remain outside the public Git tree. Its SHA-256 fingerprint is recorded in the registry and [provenance note](provenance.md). Public inputs contain the analytical records required to inspect and reproduce the study.
 
-The project does not apply a broad license to jointly authored source material without an established rights basis. Citation links identify underlying primary documents; they do not imply sponsorship or endorsement.
+Primary documents and research literature retain their source citations. Source attribution does not imply sponsorship or endorsement.
+
+## 7. Display data and artifact checks
+
+All displayed numerical curves and valuation cells have CSV alternatives: `valuation_heatmap.csv` (25 cells), `valuation_decomposition.csv` (4 scenarios), `portfolio_curves.csv` (505 correlation/weight combinations), and `gordon_curves.csv` (valid displayed one-stage cases). The core 27-case valuation design remains separate. The [figure guide](figure-guide.md) maps each figure to these tables and its interpretation.
+
+Run `python src/check_project.py` after regenerating numerical results to check local links, selected repeated bilingual results, table dimensions, and DOI agreement. Add `--figures` in the plotting environment to inspect all eight PNG/SVG pairs and write the figure manifest. These local checks record implementation and artifact consistency; they do not validate the historical market-data source.

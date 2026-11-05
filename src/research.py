@@ -7,7 +7,7 @@ import math
 import statistics
 from pathlib import Path
 
-from analysis import compute, portfolio_sd
+from analysis import compute, portfolio_sd, gordon_value
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -112,6 +112,37 @@ def write_csv(path, rows):
         w.writerows(rows)
 
 
+def valuation_display_data():
+    """Exact heatmap and selected shock values, separately from the core 27 cases."""
+    heatmap = []
+    for rate in (.08, .09, .10, .11, .12):
+        for growth in (.01, .02, .03, .04, .05):
+            heatmap.append({"discount_rate": rate, "terminal_growth": growth,
+                            "high_growth": .15, "d0": 1, "years": 5,
+                            **two_stage_value(1, .15, growth, rate)})
+    shocks = []
+    for name, high, terminal, rate in [("Base", .15, .03, .10), ("r + 100 bp", .15, .03, .11),
+                                       ("Terminal g - 100 bp", .15, .02, .10), ("Early g - 500 bp", .10, .03, .10)]:
+        shocks.append({"scenario": name, "high_growth": high, "terminal_growth": terminal,
+                       "discount_rate": rate, "d0": 1, "years": 5,
+                       **two_stage_value(1, high, terminal, rate)})
+    return heatmap, shocks
+
+
+def figure_curve_data():
+    """Tabular alternatives to both correlation and one-stage valuation curves."""
+    _, summary = compute()
+    sa, sb = [summary["assets"][s]["sample_quarterly_sd_pct"] for s in ("NVO", "LLY")]
+    correlations = (0.0, summary["sample_correlation"], .6, .9, 1.0)
+    portfolio = [{"correlation": rho, "weight_nvo": i / 100,
+                  "quarterly_sd_pct": portfolio_sd(i / 100, sa, sb, rho)}
+                 for rho in correlations for i in range(101)]
+    gordon = [{"next_dividend": 1, "required_return": r, "growth": i / 1000,
+               "value_per_next_dividend": gordon_value(1, r, i / 1000)}
+              for r in (.08, .10, .12) for i in range(120) if r - i / 1000 >= .005]
+    return portfolio, gordon
+
+
 def main():
     out = ROOT / "results"
     out.mkdir(exist_ok=True)
@@ -122,6 +153,12 @@ def main():
     write_csv(out / "valuation_scenarios.csv", scenarios)
     write_csv(out / "leave_one_out.csv", robust["leave_one_out"])
     write_csv(out / "correlation_stress.csv", robust["correlation_stress"])
+    heatmap, decomposition = valuation_display_data()
+    curves, gordon = figure_curve_data()
+    write_csv(out / "valuation_heatmap.csv", heatmap)
+    write_csv(out / "valuation_decomposition.csv", decomposition)
+    write_csv(out / "portfolio_curves.csv", curves)
+    write_csv(out / "gordon_curves.csv", gordon)
     summary = {"annual_growth": cagr, "portfolio_robustness": robust, "normalized_valuation_baseline": valuation,
                "valuation_scope": "Hypothetical D0=1; five years at 15% dividend growth; terminal g=3%; r=10%. No company target prices.",
                "cash_metric_scope": "CFO less tangible capex is a deliberately narrow cash measure, not FCFE or harmonized company-defined free cash flow."}

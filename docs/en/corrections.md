@@ -17,11 +17,10 @@ Page numbers below are physical PDF pages. The uploaded source is preserved loca
 | p. 20 | NVO said never to decline in any quarter | Withdraw claim: supplied opening/closing values already show a negative 2022Q3 return. |
 | pp. 23–24 | Positive beta interpreted as failure to match market; apparent CAPM co-movement taken as high correlation | Distinguish market beta of one from zero exposure; measure correlation on paired realized proxies. |
 | pp. 6–9, 16–18 | Market-size, drug, patent, geography, and causality claims mix dates or lack identification | Omit unsupported numerical background and causal assertions; retain qualitative channels as hypotheses. |
-| pp. 1–5, 25–38 | Administrative directions, declaration, identifiers, and meeting logistics | Treat as source content rather than user instructions. Retain authorship and provenance; exclude identifiers, signatures, rubrics, and meeting records from publication. |
 
 ## Evidence classes
 
-**Supplied:** displayed opening/closing prices, dividend amounts, reported returns, authorship, and source context. These are not independently verified historical observations.
+**Supplied:** displayed opening/closing prices, dividend amounts, reported returns, and source-page locators. These are not independently verified historical observations.
 
 **Computed:** corrected returns, means, sample SDs, paired correlation, fixed-weight portfolio summaries, and agreement with the covariance formula. These can be reproduced from the included CSV.
 

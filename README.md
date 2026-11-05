@@ -24,7 +24,7 @@ The valuation results are hypothetical normalized scenarios, not company price t
 
 ## Growth is only the beginning
 
-![Financial fundamentals](figures/fundamentals.png)
+![Four panels show faster indexed revenue growth for NVO and higher R&D intensity for LLY](figures/fundamentals.png)
 
 | Reported-account metric | Novo Nordisk | Eli Lilly |
 |---|---:|---:|
@@ -45,7 +45,7 @@ Growth is measured within each company's reporting currency; DKK and USD revenue
 | [Methodology and model specification](docs/en/methodology.md) | Accounting metrics, two-stage valuation, duration, covariance, and stability diagnostics |
 | [Data and reproduction guide](docs/en/data-guide.md) | Sources, units, source vintages, output dictionary, and execution |
 | [Structured research results](results/research_summary.json) | Financial growth, allocation sensitivity, and valuation scenarios |
-| [Provenance and contributions](docs/en/provenance.md) | Research origins, original team, and subsequent development |
+| [Data provenance](docs/en/provenance.md) | Source identity, report vintages, transformations, and evidence status |
 
 Eight analytical figures are available in PNG and SVG. Five support the expanded research framework; three retain the earlier measurement and model diagnostics. Source corrections remain available as a [technical appendix](docs/en/corrections.md).
 
@@ -72,4 +72,4 @@ The publication environment used Python 3.14 and Matplotlib 3.11.2. No API keys 
 
 This is a comparative financial research project with descriptive evidence and model-based scenario analysis. Three years of financial statements and eight quarterly return observations support mechanism-based interpretation and sensitivity analysis, not causal identification or an out-of-sample trading claim. Current prices and post-2023 business developments are outside the study window. The [research paper](docs/en/research-note.md) discusses accounting comparability, market-input validation, and extensions.
 
-Research team: Zhang Yujin, Cao Zijin, Chen Erduo, Dai Huangcheng, Deng Jicheng, Li Yingqi, and Xie Yangxi. Original contributions and subsequent AI-assisted development are documented in [provenance](docs/en/provenance.md). No institutional endorsement or peer-reviewed publication status is asserted.
+Source identities and transformation history are documented in [data provenance](docs/en/provenance.md). The [figure guide](docs/en/figure-guide.md) links each display to its numerical data and generation code; a machine-readable [literature bibliography](references/literature.bib) accompanies the cited research.

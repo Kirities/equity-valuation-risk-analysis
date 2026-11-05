@@ -1,0 +1,199 @@
+{
+  "generator": "src/check_project.py --figures",
+  "matplotlib": "3.11.2",
+  "scope": "Automated file, data-link, opacity, and palette checks; no accessibility or scientific certification",
+  "background": "opaque white",
+  "svg_text": "glyph paths for font portability",
+  "contrast_on_white": {
+    "teal": 4.819938840669658,
+    "gold": 5.0917741318295615,
+    "red": 6.080897583262138,
+    "navy": 13.927868749846114
+  },
+  "figures": [
+    {
+      "figure": "fundamentals",
+      "pixels": [
+        2180,
+        1370
+      ],
+      "mode": "RGBA",
+      "dpi": [
+        180.00979999999998,
+        180.00979999999998
+      ],
+      "svg_viewbox": "0 0 872.39952 548.39952",
+      "png_bytes": 209846,
+      "svg_bytes": 103205,
+      "data": [
+        "results/financial_metrics.csv"
+      ],
+      "data_sha256": {
+        "results/financial_metrics.csv": "a2d550d24a169003fb10f51eb22b4cfdb93949bb5bc770d2a7cb6472f6f607c8"
+      },
+      "svg_sha256": "9fb6c547dafe282a3e9191e04a431ec260dbb19e5f0c96c30159a37d9ce04ac4",
+      "kind": "computed display"
+    },
+    {
+      "figure": "cashflow-quality",
+      "pixels": [
+        2000,
+        884
+      ],
+      "mode": "RGBA",
+      "dpi": [
+        180.00979999999998,
+        180.00979999999998
+      ],
+      "svg_viewbox": "0 0 800.39952 353.99952",
+      "png_bytes": 84122,
+      "svg_bytes": 55301,
+      "data": [
+        "results/financial_metrics.csv"
+      ],
+      "data_sha256": {
+        "results/financial_metrics.csv": "a2d550d24a169003fb10f51eb22b4cfdb93949bb5bc770d2a7cb6472f6f607c8"
+      },
+      "svg_sha256": "fe4d22983a8f0704e13d1d8dc0ec79bff9bac3770e9b6259dd0c861f5f9648c8",
+      "kind": "computed display"
+    },
+    {
+      "figure": "portfolio-robustness",
+      "pixels": [
+        2180,
+        920
+      ],
+      "mode": "RGBA",
+      "dpi": [
+        180.00979999999998,
+        180.00979999999998
+      ],
+      "svg_viewbox": "0 0 872.39952 368.39952",
+      "png_bytes": 179870,
+      "svg_bytes": 97066,
+      "data": [
+        "results/portfolio_curves.csv",
+        "results/leave_one_out.csv"
+      ],
+      "data_sha256": {
+        "results/portfolio_curves.csv": "d21bdc9f7dd3a17e76f17135a6d694f1ae519cb2240afd8495ab455b6909ca23",
+        "results/leave_one_out.csv": "6f703116ca0924b42b732611615eb333aa1c2a4c0f08c10fed101bfa125444ac"
+      },
+      "svg_sha256": "3a768cd87e5e56b9400113bc0c33b80948f92f0c4fd4c7ab270df23d14c0a26f",
+      "kind": "computed display"
+    },
+    {
+      "figure": "valuation-regimes",
+      "pixels": [
+        2180,
+        920
+      ],
+      "mode": "RGBA",
+      "dpi": [
+        180.00979999999998,
+        180.00979999999998
+      ],
+      "svg_viewbox": "0 0 872.39952 368.39952",
+      "png_bytes": 159314,
+      "svg_bytes": 96490,
+      "data": [
+        "results/valuation_heatmap.csv",
+        "results/valuation_decomposition.csv"
+      ],
+      "data_sha256": {
+        "results/valuation_heatmap.csv": "321981f0c25dced7dbf48b4f18fd8c8f185b81f3b9afa7e43e074f46c57584c2",
+        "results/valuation_decomposition.csv": "2533c12fbb94b3f3c9190302cd160634ef14499407c4c475e14c4ec44d504d9b"
+      },
+      "svg_sha256": "891c18a29f371c6ca162837f04239b092a4b2038518217701a1d4058778d5c6e",
+      "kind": "computed display"
+    },
+    {
+      "figure": "research-framework",
+      "pixels": [
+        2180,
+        866
+      ],
+      "mode": "RGBA",
+      "dpi": [
+        180.00979999999998,
+        180.00979999999998
+      ],
+      "svg_viewbox": "0 0 872.39952 346.79952",
+      "png_bytes": 115252,
+      "svg_bytes": 72637,
+      "data": [],
+      "data_sha256": {},
+      "svg_sha256": "559442fc31a2aa7568a48eede30a436ddd2b0a2fa80d91d384ba3c1110944773",
+      "kind": "conceptual channels, not estimated causal effects"
+    },
+    {
+      "figure": "return-audit",
+      "pixels": [
+        1938,
+        690
+      ],
+      "mode": "RGBA",
+      "dpi": [
+        159.9946,
+        159.9946
+      ],
+      "svg_viewbox": "0 0 872.39952 310.79952",
+      "png_bytes": 99231,
+      "svg_bytes": 65637,
+      "data": [
+        "results/recomputed_quarterly.csv"
+      ],
+      "data_sha256": {
+        "results/recomputed_quarterly.csv": "c12d7e403636dd281b64181cee55daedd6d13ae8bf676e79728d497803ffcda1"
+      },
+      "svg_sha256": "1038295a7635d375e65464beb963e87da75691777e49663e42121676fb05fb0e",
+      "kind": "computed display"
+    },
+    {
+      "figure": "portfolio-sensitivity",
+      "pixels": [
+        1426,
+        786
+      ],
+      "mode": "RGBA",
+      "dpi": [
+        159.9946,
+        159.9946
+      ],
+      "svg_viewbox": "0 0 641.99952 353.99952",
+      "png_bytes": 124005,
+      "svg_bytes": 68363,
+      "data": [
+        "results/portfolio_curves.csv"
+      ],
+      "data_sha256": {
+        "results/portfolio_curves.csv": "d21bdc9f7dd3a17e76f17135a6d694f1ae519cb2240afd8495ab455b6909ca23"
+      },
+      "svg_sha256": "caa677f95de123ffec448571dc608be4049cc049d7304c24dcd3605215e583c0",
+      "kind": "computed display"
+    },
+    {
+      "figure": "gordon-sensitivity",
+      "pixels": [
+        1426,
+        754
+      ],
+      "mode": "RGBA",
+      "dpi": [
+        159.9946,
+        159.9946
+      ],
+      "svg_viewbox": "0 0 641.99952 339.59952",
+      "png_bytes": 97834,
+      "svg_bytes": 56691,
+      "data": [
+        "results/gordon_curves.csv"
+      ],
+      "data_sha256": {
+        "results/gordon_curves.csv": "27ccff52137c30e7762ed1df20afee8b3167f71cd95e9d365682b269179c4636"
+      },
+      "svg_sha256": "44d19752cb257396404e78cb92bc8ed39f2472d7c4129a9adeee51681526846e",
+      "kind": "computed display"
+    }
+  ]
+}
