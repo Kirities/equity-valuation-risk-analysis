@@ -1,6 +1,6 @@
-# Pharmaceutical Innovation and Equity Risk
+# Equity Valuation and Risk Analysis
 
-## Growth quality, valuation duration, and portfolio resilience in Novo Nordisk and Eli Lilly
+## Dividend discounting and covariance estimation for Novo Nordisk and Eli Lilly
 
 [简体中文](../zh-CN/research-note.md) · [Project overview](../../README.md) · [Methods](methodology.md)
 

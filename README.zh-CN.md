@@ -1,8 +1,8 @@
-<p align="center"><img src="figures/cover.svg" alt="制药创新与权益风险研究" width="100%"></p>
+<p align="center"><img src="figures/cover.svg" alt="基于股息折现与协方差估计的权益估值与风险分析" width="100%"></p>
 
-# 制药创新与权益风险
+# 基于股息折现与协方差估计的权益估值与风险分析
 
-### 诺和诺德与礼来的增长质量、估值久期及组合韧性研究
+### 诺和诺德与礼来的比较研究（2021–2023）
 
 [English](README.md) · [研究正文](docs/zh-CN/research-note.md) · [研究方法](docs/zh-CN/methodology.md) · [数据与结果](docs/zh-CN/data-guide.md)
 
@@ -22,7 +22,7 @@
 
 估值结果属于标准化假设情景，不是公司目标价。季度收益结果以早期研究输入为条件，其历史价格与股息尚未独立重建；年度财务输入则已对照两家公司 2023 年报核查。各类证据的区别见[数据说明](docs/zh-CN/data-guide.md)。
 
-## 从增长进入价值分析
+## 财务报表比较
 
 ![四面板展示 NVO 更快的收入指数增长及 LLY 更高的研发强度](figures/fundamentals.png)
 

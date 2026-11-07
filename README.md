@@ -1,8 +1,8 @@
-<p align="center"><img src="figures/cover.svg" alt="Pharmaceutical Innovation and Equity Risk" width="100%"></p>
+<p align="center"><img src="figures/cover.svg" alt="Equity Valuation and Risk Analysis" width="100%"></p>
 
-# Pharmaceutical Innovation and Equity Risk
+# Equity Valuation and Risk Analysis
 
-### Growth quality, valuation duration, and portfolio resilience in Novo Nordisk and Eli Lilly
+### Dividend discounting and covariance estimation for Novo Nordisk and Eli Lilly
 
 [简体中文](README.zh-CN.md) · [Research paper](docs/en/research-note.md) · [Methods](docs/en/methodology.md) · [Data and results](docs/en/data-guide.md)
 
@@ -22,7 +22,7 @@ The study combines a **2021–2023 financial-statement panel**, a **2022–2023 
 
 The valuation results are hypothetical normalized scenarios, not company price targets. Quarterly return results remain conditional on legacy inputs whose price and dividend histories have not been independently reconstructed. Annual financial inputs were checked against the companies' 2023 filings. The [data guide](docs/en/data-guide.md) makes these evidence distinctions explicit.
 
-## Growth is only the beginning
+## Financial-statement comparison
 
 ![Four panels show faster indexed revenue growth for NVO and higher R&D intensity for LLY](figures/fundamentals.png)
 
