@@ -1,4 +1,4 @@
-<p align="center"><img src="figures/cover.svg" alt="Equity Valuation and Risk Analysis" width="100%"></p>
+<p align="center"><img src="figures/analysis-cover.svg" alt="Equity Valuation and Risk Analysis" width="100%"></p>
 
 # Equity Valuation and Risk Analysis
 

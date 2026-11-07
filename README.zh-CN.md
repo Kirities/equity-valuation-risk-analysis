@@ -1,4 +1,4 @@
-<p align="center"><img src="figures/cover.svg" alt="基于股息折现与协方差估计的权益估值与风险分析" width="100%"></p>
+<p align="center"><img src="figures/analysis-cover.svg" alt="基于股息折现与协方差估计的权益估值与风险分析" width="100%"></p>
 
 # 基于股息折现与协方差估计的权益估值与风险分析
 
