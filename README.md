@@ -1,12 +1,10 @@
-<p align="center"><img src="figures/analysis-cover.svg" alt="Equity Valuation and Risk Analysis" width="100%"></p>
+# The cash flow gap between Novo Nordisk and Eli Lilly
 
-# Equity Valuation and Risk Analysis
+*Dividend valuation, terminal value sensitivity and portfolio risk, 2021–2023*
 
-### Dividend discounting and covariance estimation for Novo Nordisk and Eli Lilly
+[简体中文](README.zh-CN.md) · [Research paper](docs/en/research-note.md) · [Methods](docs/en/methodology.md) · [Data and results](docs/en/data-guide.md) · [Python analysis](src/research.py)
 
-[简体中文](README.zh-CN.md) · [Research paper](docs/en/research-note.md) · [Methods](docs/en/methodology.md) · [Data and results](docs/en/data-guide.md)
-
-Novo Nordisk and Eli Lilly each spent about a tenth of 2023 revenue on tangible capital investment. Operating cash flow, however, amounted to **46.89% of revenue at Novo Nordisk and 12.43% at Lilly**. After tangible capital spending, the corresponding figures were 35.78% and 2.32%.
+After tangible capital spending, Novo Nordisk retained **35.78% of revenue** in operating cash in 2023. Eli Lilly retained **2.32%**. The 33.46 percentage point gap arose largely before capital spending. Both companies invested about a tenth of revenue in tangible assets, yet operating cash flow reached 46.89% of revenue at Novo Nordisk and 12.43% at Lilly.
 
 Revenue grew at a compound annual rate of 28.44% at Novo Nordisk and 9.77% at Lilly over 2021–2023. Lilly devoted 27.29% of 2023 revenue to R&D, nearly twice Novo Nordisk’s 13.97%.
 
