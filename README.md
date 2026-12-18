@@ -6,17 +6,17 @@
 
 [简体中文](README.zh-CN.md) · [Research paper](docs/en/research-note.md) · [Methods](docs/en/methodology.md) · [Data and results](docs/en/data-guide.md)
 
-Therapeutic innovation creates commercial opportunity, but its translation into shareholder value depends on reinvestment, cash conversion, the duration of expected growth, and the way risks combine in a portfolio. This comparative research project examines those links through Novo Nordisk and Eli Lilly during a period of expanding diabetes and obesity treatment opportunities.
+Novo Nordisk and Eli Lilly each spent about a tenth of 2023 revenue on tangible capital investment. Operating cash flow, however, amounted to **46.89% of revenue at Novo Nordisk and 12.43% at Lilly**. After tangible capital spending, the corresponding figures were 35.78% and 2.32%.
 
-The study combines a **2021–2023 financial-statement panel**, a **2022–2023 quarterly return input panel**, and **explicit valuation and correlation scenarios**. Its central argument is that business growth, valuation exposure, and portfolio risk should be studied together: none is a sufficient substitute for the others.
+Revenue grew at a compound annual rate of 28.44% at Novo Nordisk and 9.77% at Lilly over 2021–2023. Lilly devoted 27.29% of 2023 revenue to R&D, nearly twice Novo Nordisk’s 13.97%.
 
-## Research architecture
+## Financial performance, valuation and diversification
 
 ![Research framework](figures/research-framework.png)
 
 | Research question | Analysis | Principal result |
 |---|---|---|
-| How does growth translate into financial capacity? | Revenue growth, R&D intensity, margins, operating cash flow, tangible reinvestment | The two firms display materially different growth and cash-conversion paths in the reported accounts. |
+| How does growth translate into financial capacity? | Revenue growth, R&D intensity, margins, operating cash flow, tangible reinvestment | Operating cash flow exceeded tangible capex by 35.78% of revenue at Novo Nordisk and 2.32% at Lilly. |
 | How much value rests on the distant future? | Two-stage dividend valuation, terminal contribution, discount-rate and growth shocks | In the normalized base scenario, 76.2% of value lies in the terminal component; a 100 bp increase in the required return reduces value by 13.1%. |
 | How robust is diversification within a shared industry? | Sample covariance, correlation stress, and leave-one-quarter-out allocation estimates | The equal-weight proxy reduces sample volatility, but the estimated minimum-variance NVO weight ranges from 14.0% to 69.7% after deleting one quarter. |
 
@@ -67,9 +67,5 @@ python src/build.py
 ```
 
 The publication environment used Python 3.14 and Matplotlib 3.11.2. No API keys or live data services are required. Plotting dependencies are pinned at the top level, not fully transitively locked.
-
-## Research scope
-
-This is a comparative financial research project with descriptive evidence and model-based scenario analysis. Three years of financial statements and eight quarterly return observations support mechanism-based interpretation and sensitivity analysis, not causal identification or an out-of-sample trading claim. Current prices and post-2023 business developments are outside the study window. The [research paper](docs/en/research-note.md) discusses accounting comparability, market-input validation, and extensions.
 
 Source identities and transformation history are documented in [data provenance](docs/en/provenance.md). The [figure guide](docs/en/figure-guide.md) links each display to its numerical data and generation code; a machine-readable [literature bibliography](references/literature.bib) accompanies the cited research.

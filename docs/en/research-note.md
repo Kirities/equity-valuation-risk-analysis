@@ -4,15 +4,13 @@
 
 [简体中文](../zh-CN/research-note.md) · [Project overview](../../README.md) · [Methods](methodology.md)
 
-**Research type:** comparative financial study with descriptive accounting evidence, a quarterly return panel, and model-based sensitivity analysis. **Accounting window:** 2021–2023. **Return window:** 2022–2023.
-
 ## Abstract
 
-Pharmaceutical innovation can expand expected demand while simultaneously increasing reinvestment needs, valuation sensitivity, and exposure to common industry shocks. This study examines these tensions through Novo Nordisk and Eli Lilly. We combine financial-statement inputs checked against the companies' 2023 filings with a legacy quarterly return panel and a normalized two-stage dividend model. Three results emerge. First, business expansion followed different financial paths: revenue compound growth over 2021–2023 was 28.44% for Novo Nordisk and 9.77% for Lilly, while their 2023 research expense intensities were 13.97% and 27.29%, respectively. Second, a normalized valuation with five years of 15% dividend growth, 3% terminal growth, and a 10% required return places 76.25% of present value in the terminal component; increasing the required return by one percentage point reduces value by 13.14%. Third, diversification and allocation stability are distinct: an equal-weight quarterly proxy has lower sample volatility than either asset, yet the estimated minimum-variance NVO weight moves from 14.01% to 69.68% across single-quarter deletions. These findings support a joint analysis of growth quality, valuation duration, and covariance uncertainty. They do not establish causal effects, company target prices, or out-of-sample investment performance.
+Revenue grew at a compound annual rate of 28.44% at Novo Nordisk and 9.77% at Lilly over 2021–2023. Lilly devoted 27.29% of 2023 revenue to R&D, nearly twice Novo Nordisk’s 13.97%. A two-stage dividend model assumes annual growth of 15% for five years and 3% thereafter. At a 10% required return, terminal value accounts for 76.25% of present value. Raising the required return to 11% cuts the valuation by 13.14%. Across eight quarterly observations in 2022–2023, an equal-weight portfolio was less volatile than either stock. Omitting one quarter at a time produced minimum-variance weights for Novo Nordisk ranging from 14.01% to 69.68%.
 
 **Keywords:** pharmaceutical innovation; financial analysis; research intensity; equity duration; terminal value; covariance uncertainty; portfolio resilience.
 
-## 1. Motivation: commercial opportunity is not a complete investment thesis
+## 1. From therapeutic demand to shareholder returns
 
 The diabetes and obesity treatment market provides a setting in which scientific development, commercialization, and investor expectations interact closely. A new indication may expand potential demand; achieving the associated sales requires access, manufacturing capacity, and reliable execution. The financial implications therefore extend beyond a sales growth forecast. Firms must finance research, absorb transaction-related charges, and commit capital before every expected benefit becomes distributable cash.
 
@@ -170,7 +168,7 @@ Three extensions follow directly: reconstruct daily total-return histories and c
 
 ## 10. Conclusion
 
-Novo Nordisk and Eli Lilly illustrate why innovation-led equity analysis benefits from a joint study of growth quality, valuation duration, and portfolio resilience. Their reported accounts exhibit different reinvestment and cash-conversion patterns. A transparent two-stage model demonstrates substantial dependence on terminal assumptions and required returns. The return panel supports sample diversification while exposing considerable fragility in estimated optimal weights. The research outcome is a coherent analytical framework with reproducible evidence and explicit boundaries, rather than a single stock ranking detached from its assumptions.
+Novo Nordisk and Eli Lilly each spent about a tenth of 2023 revenue on tangible capital investment. Operating cash flow, however, amounted to 46.89% of revenue at Novo Nordisk and 12.43% at Lilly. After tangible capital spending, the corresponding figures were 35.78% and 2.32%. Translating that gap into dividend value requires an estimate of how long it will persist and how much cash each firm will distribute. Portfolio risk also depends on how closely the stocks move together. Holding individual volatilities fixed and raising correlation from the sample estimate of 0.2031 to 0.90 increases quarterly volatility for the equal-weight portfolio from 10.23% to 12.86%.
 
 ## Research materials
 
