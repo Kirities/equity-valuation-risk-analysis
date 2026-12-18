@@ -54,7 +54,7 @@ python src/research.py
 python -m unittest discover -s tests -v
 ```
 
-重新生成八张 PNG/SVG 图需 Python 3.11 或更高版本及绘图依赖：
+重新生成九张 PNG/SVG 图需 Python 3.11 或更高版本及绘图依赖：
 
 ```bash
 python -m pip install -r requirements.txt
@@ -73,4 +73,4 @@ python src/build.py
 
 全部数值曲线和估值单元均提供 CSV：`valuation_heatmap.csv`（25 个单元）、`valuation_decomposition.csv`（4 个情景）、`portfolio_curves.csv`（505 个相关性与权重组合）、`gordon_curves.csv`（图中合法的单阶段情景）。核心 27 组估值设计单独保留。[图表指南](figure-guide.md)连接各图的数据表与解释。
 
-重建数值后运行 `python src/check_project.py`，检查本地链接、部分双语重复结果、表格维度及 DOI 一致性。绘图环境中添加 `--figures` 可检查全部八对 PNG/SVG，并生成图表清单。检查记录实现与文件一致性，不验证历史行情来源。
+重建数值后运行 `python src/check_project.py`，检查本地链接、部分双语重复结果、表格维度及 DOI 一致性。绘图环境中添加 `--figures` 可检查全部九对 PNG/SVG，并生成图表清单。检查记录实现与文件一致性，不验证历史行情来源。

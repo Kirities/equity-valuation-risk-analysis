@@ -1,8 +1,9 @@
 {
   "scope": "Automated local artifact checks; not independent validation of financial inputs or scientific conclusions",
   "document_count": 18,
-  "local_link_count": 180,
+  "local_link_count": 192,
   "row_counts": {
+    "cash_bridge.csv": 7,
     "financial_metrics.csv": 6,
     "recomputed_quarterly.csv": 16,
     "valuation_scenarios.csv": 27,
@@ -13,6 +14,6 @@
     "portfolio_curves.csv": 505
   },
   "bibliography_doi_count": 2,
-  "inspected_figure_exports": 8,
+  "inspected_figure_exports": 9,
   "errors": []
 }

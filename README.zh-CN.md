@@ -8,6 +8,10 @@
 
 2021–2023 年，诺和诺德的收入年均复合增长率为 28.44%，礼来为 9.77%。礼来 2023 年研发费用占收入的比例为 27.29%，接近诺和诺德（13.97%）的两倍。
 
+将 2021–2023 年各公司的现金流与收入分别加总后，诺和诺德扣除有形资本开支后的经营现金流占收入的比例高出 **22.26 个百分点**。去掉 2023 年，差距仍达 **15.59 个百分点**。[七组年度组合](results/cash_bridge.csv)显示，样本末年放大了既有差距。
+
+![Cash margin decomposition](figures/cash-bridge.png)
+
 ## 财务表现、估值与分散化
 
 ![研究框架](figures/research-framework.png)
@@ -45,11 +49,11 @@
 | [结构化研究结果](results/research_summary.json) | 财务增长、配置敏感性与估值情景 |
 | [数据来源](docs/zh-CN/provenance.md) | 来源标识、报告版本、数据变换与证据状态 |
 
-项目包含八张分析图，均提供 PNG 和 SVG。五张服务于扩展后的研究框架，三张保留前期指标与模型诊断。早期数据修正单列于[技术附录](docs/zh-CN/corrections.md)。
+项目包含九张分析图，均提供 PNG 和 SVG。六张服务于扩展后的研究框架，三张保留前期指标与模型诊断。早期数据修正单列于[技术附录](docs/zh-CN/corrections.md)。
 
 ## 复现研究
 
-数值分析和十五项检查仅使用 Python 标准库，要求 Python 3.10 或更高版本：
+数值分析和十八项检查仅使用 Python 标准库，要求 Python 3.10 或更高版本：
 
 ```bash
 python src/analysis.py

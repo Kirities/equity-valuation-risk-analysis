@@ -54,7 +54,7 @@ python src/research.py
 python -m unittest discover -s tests -v
 ```
 
-For all eight figures in PNG/SVG, use Python 3.11+ and the plotting dependency:
+For all nine figures in PNG/SVG, use Python 3.11+ and the plotting dependency:
 
 ```bash
 python -m pip install -r requirements.txt
@@ -73,4 +73,4 @@ Primary documents and research literature retain their source citations. Source 
 
 All displayed numerical curves and valuation cells have CSV alternatives: `valuation_heatmap.csv` (25 cells), `valuation_decomposition.csv` (4 scenarios), `portfolio_curves.csv` (505 correlation/weight combinations), and `gordon_curves.csv` (valid displayed one-stage cases). The core 27-case valuation design remains separate. The [figure guide](figure-guide.md) maps each figure to these tables and its interpretation.
 
-Run `python src/check_project.py` after regenerating numerical results to check local links, selected repeated bilingual results, table dimensions, and DOI agreement. Add `--figures` in the plotting environment to inspect all eight PNG/SVG pairs and write the figure manifest. These local checks record implementation and artifact consistency; they do not validate the historical market-data source.
+Run `python src/check_project.py` after regenerating numerical results to check local links, selected repeated bilingual results, table dimensions, and DOI agreement. Add `--figures` in the plotting environment to inspect all nine PNG/SVG pairs and write the figure manifest. These local checks record implementation and artifact consistency; they do not validate the historical market-data source.

@@ -38,3 +38,7 @@ python src/check_project.py --figures
 [图表清单](../../results/figure_manifest.json)记录导出尺寸、文件大小、不透明性检查、数值路径和数据哈希。[文件检查报告](../../results/artifact_checks.json)记录本地链接、部分双语重复数值、表格维度及书目标识符一致性。它们均为自动本地报告，不证明历史输入有效性、科学正确性、人工认可或期刊合规。
 
 绘图样式限制在临时 `rc_context` 中，导入任一绘图模块均不改变全局样式，两组图不依赖导入顺序。数值导出和绘图代码共用核心分析函数。
+
+## 现金流差距分解
+
+[SVG](../../figures/cash-bridge.svg) · [CSV](../../results/cash_bridge.csv) · [Python](../../src/research_figures.py)

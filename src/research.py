@@ -107,7 +107,7 @@ def valuations():
 
 def write_csv(path, rows):
     with path.open("w", encoding="utf-8", newline="") as f:
-        w = csv.DictWriter(f, fieldnames=list(rows[0]))
+        w = csv.DictWriter(f, fieldnames=list(rows[0]), lineterminator="\n")
         w.writeheader()
         w.writerows(rows)
 
@@ -143,9 +143,46 @@ def figure_curve_data():
     return portfolio, gordon
 
 
+def cash_bridge(panel):
+    """Compare ratios of sums within currency over all nonempty year subsets."""
+    from itertools import combinations
+    fields = ("revenue", "net_income", "operating_cashflow", "capex")
+    keys = {(r["symbol"], int(r["year"])): r for r in panel}
+    years = (2021, 2022, 2023)
+    if len(panel) != 6 or set(keys) != {(s, y) for s in ("NVO", "LLY") for y in years}:
+        raise ValueError("Require one observation per firm and year")
+    for row in panel:
+        if not all(math.isfinite(float(row[f])) for f in fields) or float(row["revenue"]) <= 0:
+            raise ValueError("Invalid financial amount")
+
+    def margins(symbol, window):
+        sales, earnings, cash, investment = [
+            math.fsum(float(keys[symbol, y][f]) for y in window) for f in fields]
+        return [100 * v / sales for v in
+                (earnings, cash - earnings, -investment, cash - investment)]
+
+    rows = []
+    for size in range(1, 4):
+        for window in combinations(years, size):
+            a, b = (margins(s, window) for s in ("NVO", "LLY"))
+            income, conversion, investment, gap = [x - y for x, y in zip(a, b)]
+            if abs(income + conversion + investment - gap) > 1e-10:
+                raise ArithmeticError("Bridge does not reconcile")
+            rows.append(dict(years="+".join(map(str, window)), nvo_pct=a[-1], lly_pct=b[-1],
+                             income_pp=income, conversion_pp=conversion,
+                             investment_pp=investment, gap_pp=gap))
+    return rows
+
+
+def bridge_data():
+    with (ROOT / "data/annual_financials.csv").open(encoding="utf-8", newline="") as stream:
+        return cash_bridge(list(csv.DictReader(stream)))
+
+
 def main():
     out = ROOT / "results"
     out.mkdir(exist_ok=True)
+    write_csv(out / "cash_bridge.csv", bridge_data())
     annual, cagr = fundamentals()
     robust = robustness()
     scenarios, valuation = valuations()

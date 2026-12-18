@@ -8,7 +8,7 @@ from matplotlib.patches import FancyBboxPatch, FancyArrowPatch
 from matplotlib.colors import LinearSegmentedColormap, to_hex
 from analysis import compute, portfolio_sd
 from research import fundamentals, robustness, valuation_display_data, figure_curve_data
-from plot_style import STYLE, COLORS, MARKERS, LINESTYLES, NAVY, TEAL, GOLD, RED, contrast_ratio
+from plot_style import export_svg, STYLE, COLORS, MARKERS, LINESTYLES, NAVY, TEAL, GOLD, RED, contrast_ratio
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "figures"
@@ -23,7 +23,7 @@ def polish(ax):
 def save(fig, name):
     OUT.mkdir(exist_ok=True)
     fig.savefig(OUT / (name + ".png"), dpi=180, bbox_inches="tight", facecolor="white")
-    fig.savefig(OUT / (name + ".svg"), bbox_inches="tight", facecolor="white", metadata={"Date": None})
+    export_svg(fig, OUT / f"{name}.svg")
     plt.close(fig)
 
 
@@ -148,8 +148,36 @@ def draw_framework():
     save(fig, "research-framework")
 
 
+def draw_bridge():
+    from research import bridge_data
+    rows = bridge_data()
+    fig, axes = plt.subplots(1, 4, figsize=(12, 4.7), sharey=True, layout="constrained")
+    for ax, key, title, color in zip(
+        axes, ("income_pp", "conversion_pp", "investment_pp", "gap_pp"),
+        ("Net income", "CFO less income", "Less capex", "Cash margin gap"),
+        (TEAL, GOLD, RED, NAVY)
+    ):
+        ax.set_title(title, loc="left", weight="bold")
+        ax.axvline(0, color="#a7b5c6", lw=1)
+        for i, row in enumerate(rows):
+            v = row[key]
+            ax.hlines(i, 0, v, color=color, lw=3)
+            ax.scatter(v, i, color=color, s=24)
+            ax.text(max(v, 0) + 1.3, i, f"{v:+.2f}", va="center", fontsize=9)
+        ax.set(xlim=(-3, 45), xticks=[0, 10, 20, 30, 40], ylim=(6.6, -.6))
+        ax.set_yticks(range(7), [r["years"].replace("+", " + ") for r in rows])
+        ax.spines[:].set_visible(False)
+        ax.tick_params(length=0, pad=6)
+        for y in (2.5, 5.5):
+            ax.axhline(y, color="#cad2dc", lw=.8)
+    fig.suptitle("Cash after tangible investment   /   Novo Nordisk less Eli Lilly", weight="bold")
+    fig.supxlabel("Percentage points of revenue   |   Each firm pools amounts over the indicated years", fontsize=10)
+    save(fig, "cash-bridge")
+
+
 def main():
     with plt.rc_context(STYLE):
+        draw_bridge()
         draw_fundamentals()
         draw_cashflow()
         draw_robustness()

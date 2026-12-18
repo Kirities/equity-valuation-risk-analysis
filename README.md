@@ -8,6 +8,10 @@ After tangible capital spending, Novo Nordisk retained **35.78% of revenue** in 
 
 Revenue grew at a compound annual rate of 28.44% at Novo Nordisk and 9.77% at Lilly over 2021–2023. Lilly devoted 27.29% of 2023 revenue to R&D, nearly twice Novo Nordisk’s 13.97%.
 
+Pooling 2021–2023 amounts within each firm puts Novo Nordisk’s cash margin after tangible investment **22.26 percentage points** above Lilly’s. Excluding 2023 leaves **15.59 points**. The final year magnifies a difference visible across [all seven year selections](results/cash_bridge.csv).
+
+![Cash margin decomposition](figures/cash-bridge.png)
+
 ## Financial performance, valuation and diversification
 
 ![Research framework](figures/research-framework.png)
@@ -45,11 +49,11 @@ Growth is measured within each company's reporting currency; DKK and USD revenue
 | [Structured research results](results/research_summary.json) | Financial growth, allocation sensitivity, and valuation scenarios |
 | [Data provenance](docs/en/provenance.md) | Source identity, report vintages, transformations, and evidence status |
 
-Eight analytical figures are available in PNG and SVG. Five support the expanded research framework; three retain the earlier measurement and model diagnostics. Source corrections remain available as a [technical appendix](docs/en/corrections.md).
+Nine analytical figures are available in PNG and SVG. Six support the expanded research framework; three retain the earlier measurement and model diagnostics. Source corrections remain available as a [technical appendix](docs/en/corrections.md).
 
 ## Reproduce the research
 
-The numerical analyses and 15 checks use Python's standard library (Python 3.10+):
+The numerical analyses and 18 checks use Python's standard library (Python 3.10+):
 
 ```bash
 python src/analysis.py

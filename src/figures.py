@@ -7,7 +7,7 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 from analysis import compute
 from research import figure_curve_data
-from plot_style import STYLE, COLORS, TEAL, GOLD, RED
+from plot_style import export_svg, STYLE, COLORS, TEAL, GOLD, RED
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "figures"
@@ -15,7 +15,7 @@ OUT = ROOT / "figures"
 
 def save(fig, name):
     OUT.mkdir(exist_ok=True)
-    fig.savefig(OUT / f"{name}.svg", bbox_inches="tight", metadata={"Date": None})
+    export_svg(fig, OUT / f"{name}.svg")
     fig.savefig(OUT / f"{name}.png", dpi=160, bbox_inches="tight")
     plt.close(fig)
 

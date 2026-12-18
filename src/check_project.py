@@ -14,6 +14,7 @@ import xml.etree.ElementTree as ET
 ROOT = Path(__file__).resolve().parents[1]
 
 FIGURE_DATA = {
+    "cash-bridge": ["results/cash_bridge.csv"],
     "fundamentals": ["results/financial_metrics.csv"],
     "cashflow-quality": ["results/financial_metrics.csv"],
     "portfolio-robustness": ["results/portfolio_curves.csv", "results/leave_one_out.csv"],
@@ -57,7 +58,7 @@ def main():
         for value in repeated:
             if value not in text:
                 errors.append(f"Missing or inconsistent repeated result: {relative}: {value}")
-    expected_rows = {"financial_metrics.csv": 6, "recomputed_quarterly.csv": 16, "valuation_scenarios.csv": 27,
+    expected_rows = {"cash_bridge.csv": 7, "financial_metrics.csv": 6, "recomputed_quarterly.csv": 16, "valuation_scenarios.csv": 27,
                      "valuation_heatmap.csv": 25, "valuation_decomposition.csv": 4,
                      "correlation_stress.csv": 15, "leave_one_out.csv": 8, "portfolio_curves.csv": 505}
     row_counts = {}

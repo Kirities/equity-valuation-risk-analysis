@@ -16,3 +16,11 @@ def contrast_ratio(first, second):
         return sum(x * w for x, w in zip(linear, (.2126, .7152, .0722)))
     high, low = sorted((luminance(first), luminance(second)), reverse=True)
     return (high + .05) / (low + .05)
+
+
+def export_svg(fig, path):
+    """Stabilize file hashes across platforms and remove path padding."""
+    fig.savefig(path, bbox_inches="tight", facecolor="white", metadata={"Date": None})
+    lines = path.read_text(encoding="utf-8").splitlines()
+    path.write_text("\n".join(line.rstrip() for line in lines) + "\n",
+                    encoding="utf-8", newline="\n")

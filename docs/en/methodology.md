@@ -84,3 +84,13 @@ The deletion analysis omits each quarter in turn, estimates covariance from the 
 Fifteen implemented checks cover return arithmetic, source denominator consistency, covariance identities, portfolio endpoints, admissible valuation domains, the one-stage/two-stage equivalence when growth rates match, terminal cash-flow timing, monotonicity in the required return, and filing-vintage arithmetic. Figures are generated from these functions and inspected visually.
 
 The tests establish implementation behavior. Filing checks establish the annual input transcription against the identified statements. Neither validates the legacy market input history, a clinical forecast, or a causal claim. The research avoids Sharpe-ratio rankings, an efficient-frontier investment recommendation, and statistical significance claims because the available evidence does not support their required assumptions. Proposed extensions appear in the main paper.
+
+## Exact cash margin decomposition
+
+For each nonempty selection of years, let S, N, C and K denote the firm’s summed sales, net income, operating cash flow and tangible spending (positive outlay). Δ subtracts Lilly’s ratio from Novo Nordisk’s. The factor of 100 expresses contributions in percentage points.
+
+$$
+100\Delta[(C-K)/S]=100\Delta[N/S]+100\Delta[(C-N)/S]-100\Delta[K/S].
+$$
+
+Firm-specific denominators imply sales weights within each firm. Rescaling all three years of one firm by the same currency factor leaves the result unchanged. Year-specific exchange rates could alter the weights. Three years yield seven nonempty selections, including the discontinuous 2021 and 2023 pair. Overlapping selections measure sensitivity to inclusion and cannot support independent-sample inference. C−N aggregates all reconciling items and cannot isolate working capital.

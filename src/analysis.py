@@ -84,7 +84,7 @@ def write_outputs(rows: list[dict], summary: dict) -> None:
     out = ROOT / "results"
     out.mkdir(exist_ok=True)
     with (out / "recomputed_quarterly.csv").open("w", encoding="utf-8", newline="") as f:
-        writer = csv.DictWriter(f, fieldnames=list(rows[0]))
+        writer = csv.DictWriter(f, fieldnames=list(rows[0]), lineterminator="\n")
         writer.writeheader()
         writer.writerows(rows)
     (out / "summary.json").write_text(json.dumps(summary, indent=2) + "\n", encoding="utf-8")

@@ -38,3 +38,7 @@ python src/check_project.py --figures
 The [figure manifest](../../results/figure_manifest.json) records exported dimensions, file sizes, opacity checks, numerical data paths, and data hashes. The [artifact check report](../../results/artifact_checks.json) records local links, selected repeated bilingual values, table dimensions, and bibliography identifier agreement. Both are automated local reports. They do not establish historical input validity, scientific correctness, human approval, or publisher compliance.
 
 Plotting styles are applied within temporary `rc_context` blocks. Importing either figure module does not modify the global style, so the two figure sets do not depend on import order. Core analysis functions are shared by the data exports and plotting code.
+
+## Cash margin decomposition
+
+[SVG](../../figures/cash-bridge.svg) · [CSV](../../results/cash_bridge.csv) · [Python](../../src/research_figures.py)

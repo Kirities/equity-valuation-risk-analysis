@@ -6,15 +6,16 @@
 
 ## Abstract
 
-Revenue grew at a compound annual rate of 28.44% at Novo Nordisk and 9.77% at Lilly over 2021–2023. Lilly devoted 27.29% of 2023 revenue to R&D, nearly twice Novo Nordisk’s 13.97%. A two-stage dividend model assumes annual growth of 15% for five years and 3% thereafter. At a 10% required return, terminal value accounts for 76.25% of present value. Raising the required return to 11% cuts the valuation by 13.14%. Across eight quarterly observations in 2022–2023, an equal-weight portfolio was less volatile than either stock. Omitting one quarter at a time produced minimum-variance weights for Novo Nordisk ranging from 14.01% to 69.68%.
+Relative to cumulative sales, operating cash flow after tangible investment was 22.26 percentage points higher at Novo Nordisk over the three years. Both firms’ margins declined from 2022 to 2023. A steeper decline at Lilly widened the gap by 15.82 points. Revenue grew at a compound annual rate of 28.44% at Novo Nordisk and 9.77% at Lilly over 2021–2023. Lilly devoted 27.29% of 2023 revenue to R&D, nearly twice Novo Nordisk’s 13.97%. A two-stage dividend model assumes annual growth of 15% for five years and 3% thereafter. At a 10% required return, terminal value accounts for 76.25% of present value. Raising the required return to 11% cuts the valuation by 13.14%. Across eight quarterly observations in 2022–2023, an equal-weight portfolio was less volatile than either stock. Omitting one quarter at a time produced minimum-variance weights for Novo Nordisk ranging from 14.01% to 69.68%.
 
 **Keywords:** pharmaceutical innovation; financial analysis; research intensity; equity duration; terminal value; covariance uncertainty; portfolio resilience.
+
 
 ## 1. From therapeutic demand to shareholder returns
 
 The diabetes and obesity treatment market provides a setting in which scientific development, commercialization, and investor expectations interact closely. A new indication may expand potential demand; achieving the associated sales requires access, manufacturing capacity, and reliable execution. The financial implications therefore extend beyond a sales growth forecast. Firms must finance research, absorb transaction-related charges, and commit capital before every expected benefit becomes distributable cash.
 
-The study period includes three relevant milestones: US approval of Wegovy for chronic weight management in June 2021, Mounjaro for type 2 diabetes in May 2022, and Zepbound for chronic weight management in November 2023. These dates establish the commercial setting, not event-study estimates. Sources are the [Novo Nordisk announcement](https://www.novonordisk.com/news-and-media/news-and-ir-materials/news-details.html?id=62112), [FDA 2022 approvals register](https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2022), and [FDA Zepbound announcement](https://www.fda.gov/news-events/press-announcements/fda-approves-new-medication-chronic-weight-management).
+The study period includes three relevant milestones: US approval of Wegovy for chronic weight management in June 2021, Mounjaro for type 2 diabetes in May 2022, and Zepbound for chronic weight management in November 2023. Sources are the [Novo Nordisk announcement](https://www.novonordisk.com/news-and-media/news-and-ir-materials/news-details.html?id=62112), [FDA 2022 approvals register](https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2022), and [FDA Zepbound announcement](https://www.fda.gov/news-events/press-announcements/fda-approves-new-medication-chronic-weight-management).
 
 A stock can benefit from a strong business franchise while remaining sensitive to discount rates or disappointment about the duration of growth. Similarly, two firms with related products can diversify realized returns while sharing a future regulatory or valuation shock. The research problem is to keep these different forms of exposure visible within one coherent framework.
 
@@ -26,7 +27,7 @@ The second concerns **valuation duration**: how much of a growth-sensitive equit
 
 The third concerns **portfolio resilience**: does the observed covariance structure support diversification, and how stable are the allocation estimates to modest changes in the sample? A favorable sample risk calculation need not deliver a reliable precise weight.
 
-The contribution is an integrated comparative design. The accounting analysis identifies differences in financial capacity, the valuation model isolates sensitivity to growth and discounting, and the portfolio diagnostics distinguish covariance benefits from estimation fragility. These are complementary analyses; the study does not statistically identify a causal chain from research spending to stock returns.
+The accounts measure resources available for reinvestment. The dividend model asks what future distributions would be worth under common growth assumptions. The portfolio analysis then examines how much diversification survives changes in covariance. Each question requires a different measure of risk.
 
 ![Transmission framework](../../figures/research-framework.png)
 
@@ -38,7 +39,7 @@ The portfolio design is situated in the covariance framework of [Markowitz (1952
 
 The financial panel contains six company-year records from 2021 through 2023. Each company's 2023 filing supplies all three comparison years, reducing inconsistency from mixing report vintages. Novo Nordisk amounts are in DKK million under IFRS; Lilly amounts are in USD million under US GAAP. We compare within-company growth and dimensionless ratios, without converting monetary totals or claiming complete accounting equivalence. Inputs and statement locations are in the [source registry](../../data/source_registry.json).
 
-The market panel contains eight quarterly opening-price, closing-price, and cash-dividend inputs for each US-listed security. It is reconstructed from the supplied research record, with reproducible arithmetic corrections documented in the [measurement appendix](corrections.md). Historical price adjustment and dividend-payment settings have not been independently reconstructed. Its outputs are consequently conditional return proxies, analytically separate from the filing-based accounting evidence.
+For each US-listed security, eight quarterly observations of opening prices, closing prices and cash dividends yield return proxies. The [measurement appendix](corrections.md) traces arithmetic corrections to the archived observations. Unverified historical price adjustments and dividend timing limit the interpretation of these proxies.
 
 The scenario layer contains 27 combinations of early dividend growth, terminal growth, and the required return; additional figures use explicitly labelled stress grids. Scenario values represent a standardized dividend stream with current dividend equal to one. No scenario is calibrated as a company-specific fair value. This separation permits substantive model analysis without assigning false precision to uncertain cash-flow inputs.
 
@@ -48,7 +49,7 @@ The scenario layer contains 27 combinations of early dividend growth, terminal g
 
 Revenue increased from DKK 140,800 million to DKK 232,261 million for Novo Nordisk, and from USD 28,318.4 million to USD 34,124.1 million for Lilly. These imply two-year compound annual growth rates of 28.44% and 9.77%. In the same report vintage, research expense grew at 35.11% and 15.92% annually. The underlying accounts come from [Novo Nordisk's 2023 statements](https://www.sec.gov/Archives/edgar/data/353278/000162828024002635/nvo-20231231_d2.htm) and [Lilly's 2023 statements](https://www.sec.gov/Archives/edgar/data/59478/000005947824000065/lly-20231231.htm).
 
-Both firms therefore increased research expense faster than reported revenue over this short interval. That result describes resource commitment, not measured research productivity. Research intensity can rise because spending expands, because revenue grows more slowly, or because portfolio composition changes. Higher expenditure alone does not establish a superior pipeline or a higher probability of future clinical success.
+R&D spending grew faster than sales at both firms. This increase in intensity measures the resources committed per unit of sales. Assessing productivity would require following the funded projects through clinical milestones and commercial launch.
 
 ![Annual revenue, research intensity, net margin, and tangible capex for both firms, 2021–2023](../../figures/fundamentals.png)
 
@@ -71,13 +72,34 @@ Keeping acquired IPR&D separate is essential. Treating that charge as interchang
 | Tangible capex / revenue | 11.11% | 10.10% |
 | Operating cash flow / tangible capex | 4.22× | 1.23× |
 
-Operating cash flow relative to tangible capex offers one view of internally generated financing capacity. It is not a complete measure of distributable cash: acquisitions, intangible investments, leases, working-capital timing, tax classification, and financing commitments require separate examination. Novo Nordisk's report also notes timing effects in cash conversion, so its high ratio should not be assumed to persist indefinitely.
+Operating cash flow covered tangible spending 4.22 times at Novo Nordisk and 1.23 times at Lilly. Estimating distributable cash also requires acquisition costs, intangible investment, lease and financing commitments, tax classification and working capital movements. Novo Nordisk’s annual report highlights timing effects on cash conversion.
 
 ![Cash generation and reinvestment](../../figures/cashflow-quality.png)
 
 *Figure 3. Reported earnings, operating cash flow, and tangible capex expressed relative to revenue. CFO less tangible capex is a narrow constructed measure, not FCFE or a harmonized version of either company's free cash flow.*
 
 The analytical implication is a financing distinction rather than a stock-selection conclusion. Strong current cash generation can support growth commitments; a lower current cash surplus may accompany investment in future products. Assessing either requires the expected returns, timing, and risks of reinvestment. This study measures the accounting pattern without claiming to estimate those unobserved investment returns.
+
+### 4.4 Does the cash margin gap depend on the final year?
+
+A large cross-sectional difference in 2023 could reflect both persistent profitability differences and transient payment timing. To separate the accounting channels, the study matches calendar years across firms and scales cumulative amounts by each firm’s own cumulative sales. Entries are Novo Nordisk less Lilly, in percentage points. Investment enters with a negative sign.
+
+| Period | Net margin | CFO less income / sales¹ | Signed tangible investment | Total gap |
+|---|---:|---:|---:|---:|
+| 2021 | 14.21 | −1.16 | +0.13 | 13.18 |
+| 2022 | 9.50 | +8.50 | −0.37 | 17.64 |
+| 2023 | 20.67 | +13.79 | −1.01 | 33.46 |
+| Pooled | 15.23 | +7.82 | −0.79 | 22.26 |
+
+¹ The entire difference between operating cash flow and net income is divided by sales.
+
+![Cash margin contributions for individual and pooled years](../../figures/cash-bridge.png)
+
+*Figure 3 supplement. Columns round independently. [Unrounded estimates](../../results/cash_bridge.csv) include all three leave-one-year-out comparisons.*
+
+The gap widened by 15.82 points from 2022 to 2023. The net margin differential added 11.17 points and the difference in cash conversion added 5.29, while tangible spending offset 0.64. The widening originated largely at Lilly. Novo Nordisk’s cash margin fell 1.94 points and Lilly’s fell 17.76. Both firms therefore experienced declining margins even as the distance between them grew. A widening lead alone would misrepresent changes in the leader’s financing capacity.
+
+Pooling the three years yields margins of 36.09% and 13.83%. Omitting one year at a time gives gaps from 15.59 points without 2023 to 26.21 without 2021. Net margins contribute positively every year, whereas the conversion term is negative in 2021. The direction of the earnings difference thus has stronger support in these accounts than persistence of the 2023 conversion differential. Transaction charges, noncash adjustments and working capital can each enter this reconciliation. Identifying their individual effects requires detailed cash flow adjustments. The valuation exercise that follows therefore uses a common hypothetical dividend path.
 
 ## 5. Valuation duration: the importance of distant cash flows
 
@@ -150,11 +172,9 @@ The result separates two propositions. Diversification may reduce sample risk, w
 
 ## 8. Discussion: connecting the three research layers
 
-The findings support a layered interpretation of pharmaceutical equities. Financial statements reveal how business opportunity is translated into current earnings, research commitments, and cash. The valuation model shows how assumptions about future distributions can dominate present value even when the operating narrative is attractive. Portfolio analysis then asks how these exposures combine and whether estimated allocations survive perturbation.
+Lilly devoted nearly twice as much of each sales dollar to R&D as Novo Nordisk in 2023, while the firms allocated similar shares to tangible investment. The value of that difference depends on when new products generate cash and how much reaches shareholders. With roughly three quarters of baseline value coming from dividends beyond year five, extrapolating the current cash gap would overlook product life cycles and payout timing.
 
-Several tempting shortcuts fail. A higher R&D ratio does not automatically mean better innovation productivity. A higher accounting margin does not establish a cheaper stock. A lower historical correlation does not ensure protection against future common shocks. A sample minimum-variance weight is not an identified long-run optimum. The integrated framework is useful because it makes each of these inferential steps explicit.
-
-The annual accounts and quarterly proxies are not merged into a regression. The windows, frequencies, currency bases, and evidence quality differ, and only two firms are included. A causal model would require a substantially broader identification design. The present contribution is therefore comparative interpretation and reproducible mechanism analysis, rather than an estimated structural model of innovation returns.
+For a portfolio, the key question is how the stocks respond to a common shock. Even with markedly different cash conversion today, changes in reimbursement or financing conditions could affect both valuations together. Correlation stress quantifies the implications of such co-movement for diversification. The two firms’ annual accounts and eight quarterly return proxies cover different windows and frequencies, so the analysis evaluates operating performance and market risk separately.
 
 ## 9. Limitations and research extensions
 
@@ -164,11 +184,11 @@ Market evidence is more limited: there are eight quarterly proxies, and NVO's Se
 
 Valuation scenarios hold payout behavior and growth rates fixed by construction. They do not estimate drug-level commercial success, patent expiry, reimbursement policy, or the link between investment and future distributions. A more complete company model would couple revenue, margins, reinvestment, cash-flow availability, and payout policy, with a documented terminal transition.
 
-Three extensions follow directly: reconstruct daily total-return histories and corporate actions; develop an accounting-harmonized cash-flow valuation with transparent operating assumptions; and evaluate covariance or allocation methods over genuinely separate estimation and evaluation periods. A milestone-based event study could then examine clinical and regulatory announcements without retroactively attributing quarterly stock changes to selected news. These are proposed extensions, not completed findings.
+Three extensions follow directly: reconstruct daily total-return histories and corporate actions; develop an accounting-harmonized cash-flow valuation with transparent operating assumptions; and evaluate covariance or allocation methods over genuinely separate estimation and evaluation periods. A milestone-based event study could then examine clinical and regulatory announcements without retroactively attributing quarterly stock changes to selected news.
 
 ## 10. Conclusion
 
-Novo Nordisk and Eli Lilly each spent about a tenth of 2023 revenue on tangible capital investment. Operating cash flow, however, amounted to 46.89% of revenue at Novo Nordisk and 12.43% at Lilly. After tangible capital spending, the corresponding figures were 35.78% and 2.32%. Translating that gap into dividend value requires an estimate of how long it will persist and how much cash each firm will distribute. Portfolio risk also depends on how closely the stocks move together. Holding individual volatilities fixed and raising correlation from the sample estimate of 0.2031 to 0.90 increases quarterly volatility for the equal-weight portfolio from 10.23% to 12.86%.
+Even excluding 2023, Novo Nordisk retained 15.59 percentage points more of sales as operating cash after tangible investment. Net margins contributed positively to the gap in every year, while the cash conversion contribution changed sign. Translating that gap into dividend value requires an estimate of how long it will persist and how much cash each firm will distribute. Portfolio risk also depends on how closely the stocks move together. Holding individual volatilities fixed and raising correlation from the sample estimate of 0.2031 to 0.90 increases quarterly volatility for the equal-weight portfolio from 10.23% to 12.86%.
 
 ## Research materials
 
