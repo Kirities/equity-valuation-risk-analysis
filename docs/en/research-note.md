@@ -1,8 +1,10 @@
 # Equity Valuation and Risk Analysis
 
-## Dividend discounting and covariance estimation for Novo Nordisk and Eli Lilly
+*Dividend discounting and covariance estimation for Novo Nordisk and Eli Lilly, 2021–2023*
 
 [简体中文](../zh-CN/research-note.md) · [Project overview](../../README.md) · [Methods](methodology.md)
+
+**Keywords**  Cash conversion · Terminal value · Covariance estimation
 
 ## Abstract
 
@@ -80,7 +82,7 @@ Operating cash flow covered tangible spending 4.22 times at Novo Nordisk and 1.2
 
 The analytical implication is a financing distinction rather than a stock-selection conclusion. Strong current cash generation can support growth commitments; a lower current cash surplus may accompany investment in future products. Assessing either requires the expected returns, timing, and risks of reinvestment. This study measures the accounting pattern without claiming to estimate those unobserved investment returns.
 
-### 4.4 Does the cash margin gap depend on the final year?
+### 4.4 Cash margin differences across reporting windows
 
 A large cross-sectional difference in 2023 could reflect both persistent profitability differences and transient payment timing. To separate the accounting channels, the study matches calendar years across firms and scales cumulative amounts by each firm’s own cumulative sales. Entries are Novo Nordisk less Lilly, in percentage points. Investment enters with a negative sign.
 
@@ -100,6 +102,10 @@ A large cross-sectional difference in 2023 could reflect both persistent profita
 The gap widened by 15.82 points from 2022 to 2023. The net margin differential added 11.17 points and the difference in cash conversion added 5.29, while tangible spending offset 0.64. The widening originated largely at Lilly. Novo Nordisk’s cash margin fell 1.94 points and Lilly’s fell 17.76. Both firms therefore experienced declining margins even as the distance between them grew. A widening lead alone would misrepresent changes in the leader’s financing capacity.
 
 Pooling the three years yields margins of 36.09% and 13.83%. Omitting one year at a time gives gaps from 15.59 points without 2023 to 26.21 without 2021. Net margins contribute positively every year, whereas the conversion term is negative in 2021. The direction of the earnings difference thus has stronger support in these accounts than persistence of the 2023 conversion differential. Transaction charges, noncash adjustments and working capital can each enter this reconciliation. Identifying their individual effects requires detailed cash flow adjustments. The valuation exercise that follows therefore uses a common hypothetical dividend path.
+
+### 4.5 Cash conversion and the valuation horizon
+
+For the three years combined, the net margin difference contributes 15.23 percentage points to the cash margin spread. The conversion of earnings to operating cash adds 7.82 points, while tangible investment offsets 0.79. The distinction matters for valuation. A persistent operating advantage can affect the dividend base beyond the explicit forecast period. A temporary release of working capital can lift one year’s cash flow without supporting the same increase in future distributions. [Underlying estimates](../../results/cash_bridge.csv)
 
 ## 5. Valuation duration: the importance of distant cash flows
 

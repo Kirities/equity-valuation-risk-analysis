@@ -1,8 +1,16 @@
-# The cash flow gap between Novo Nordisk and Eli Lilly
+# Equity Valuation and Risk Analysis
 
-*Dividend valuation, terminal value sensitivity and portfolio risk, 2021–2023*
+*Dividend discounting and covariance estimation for Novo Nordisk and Eli Lilly, 2021–2023*
 
 [简体中文](README.zh-CN.md) · [Research paper](docs/en/research-note.md) · [Methods](docs/en/methodology.md) · [Data and results](docs/en/data-guide.md) · [Python analysis](src/research.py)
+
+The comparison follows revenue through three stages of the investment decision. Financial statements reveal how much cash remains after tangible investment. A two-stage dividend model measures exposure to long-run growth assumptions. Quarterly return data show how covariance estimates affect the diversification available to shareholders.
+
+![Pooled cash margin spread of 22.26 percentage points across 2021–2023](overview.svg)
+
+[Figure data](results/cash_bridge.csv) · [Figure code](tools/render_overview.py)
+
+## Cash generation and reinvestment
 
 After tangible capital spending, Novo Nordisk retained **35.78% of revenue** in operating cash in 2023. Eli Lilly retained **2.32%**. The 33.46 percentage point gap arose largely before capital spending. Both companies invested about a tenth of revenue in tangible assets, yet operating cash flow reached 46.89% of revenue at Novo Nordisk and 12.43% at Lilly.
 
@@ -71,3 +79,5 @@ python src/build.py
 The publication environment used Python 3.14 and Matplotlib 3.11.2. No API keys or live data services are required. Plotting dependencies are pinned at the top level, not fully transitively locked.
 
 Source identities and transformation history are documented in [data provenance](docs/en/provenance.md). The [figure guide](docs/en/figure-guide.md) links each display to its numerical data and generation code; a machine-readable [literature bibliography](references/literature.bib) accompanies the cited research.
+
+To refresh the overview chart after rebuilding the tables, run `python tools/render_overview.py`.
