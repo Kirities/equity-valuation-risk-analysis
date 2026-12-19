@@ -7,7 +7,7 @@
 | Input | Coverage | Source and validation | Interpretation |
 |---|---|---|---|
 | `data/annual_financials.csv` | Two companies, 2021–2023; six company-years | Manually checked against consolidated statements in each company's 2023 filing | Reported accounts; currency and accounting treatments retained |
-| `data/source_quarterly.csv` | NVO and LLY, 2022Q1–2023Q4; sixteen rows | Visually transcribed from earlier research; arithmetic verified, underlying market history not independently reconstructed | Quarterly opening-to-closing return proxies |
+| `data/source_quarterly.csv` | NVO and LLY, 2022Q1–2023Q4; sixteen rows | Checked against the original table and [daily market data](references.md) | Quarterly opening-to-closing return proxies |
 | `data/source_registry.json` | Filing identities, statement locations, source fingerprint | Public primary-source links and research-source identity | Provenance and report-vintage control |
 | Scenario inputs in `src/research.py` | 27 core valuation combinations and 15 correlation/allocation stress combinations | Explicit research assumptions evaluated by tested functions | Hypothetical comparative statics, not observations |
 
@@ -28,7 +28,7 @@ Lilly's acquired IPR&D is a separate expense, not part of the `rd` numerator. NV
 
 `start_usd` and `end_usd` are the displayed quarter opening and closing inputs; `dividend_usd` is the displayed cash amount per share, despite the original table's yield label. `reported_return_pct` preserves the source calculation; `pdf_page` is the physical source-PDF page. The final LLY row's quarter label is normalized to 2023Q4 based on sequence and the source's other tables, without altering numerical values.
 
-The source cites Yahoo Finance, but no dated provider export was supplied. Repeated dividend inputs, price adjustment treatment, and the correspondence between opening and previous closing prices remain validation tasks. The repository exposes the inputs rather than implying an independently downloaded official total-return series. The [correction register](corrections.md) and [provenance](provenance.md) retain this history.
+The source cites Yahoo Finance, but no dated provider export was supplied. The [daily comparison](references.md) isolates price and dividend differences while preserving the original panel. The repository exposes the inputs rather than implying an independently downloaded official total-return series. The [correction register](corrections.md) and [provenance](provenance.md) retain this history.
 
 ## 4. Output dictionary
 

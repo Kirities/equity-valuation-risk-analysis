@@ -24,7 +24,7 @@ For beginning price $P_{0,t}$, ending price $P_{1,t}$, and source cash-dividend 
 
 The eight observations are aligned by quarter. The sample mean is $\bar R_i=\sum_tR_{i,t}/n$, sample variance uses $n-1$, and sample covariance uses the same paired observations and denominator. The Pearson correlation is the covariance divided by the product of sample standard deviations. No variance is inferred from the dispersion of CAPM model outputs.
 
-Opening prices differ from previous quarter closing prices. The series therefore omits some inter-quarter price changes if treated as a continuously invested portfolio. Dividend amounts and split conventions require independent checks. We accordingly report mean and dispersion of the quarterly proxies, not compounded wealth, annualized performance, or a verified total-return backtest. NVO's ADR split on 20 September 2023 is documented by the [issuer](https://www.novonordisk.com/news-and-media/news-and-ir-materials/news-details.html?id=166312).
+Opening prices differ from previous quarter closing prices. The series therefore omits some inter-quarter price changes if treated as a continuously invested portfolio. The [market comparison](references.md) shows a different NVO dividend schedule and two material price differences. We accordingly report mean and dispersion of the quarterly proxies, not compounded wealth, annualized performance, or a verified total-return backtest. NVO's ADR split on 20 September 2023 is documented by the [issuer](https://www.novonordisk.com/news-and-media/news-and-ir-materials/news-details.html?id=166312).
 
 ## 4. Two-stage valuation and terminal conditions
 
@@ -81,7 +81,7 @@ The deletion analysis omits each quarter in turn, estimates covariance from the 
 
 ## 8. Verification and inferential boundaries
 
-Fifteen implemented checks cover return arithmetic, source denominator consistency, covariance identities, portfolio endpoints, admissible valuation domains, the one-stage/two-stage equivalence when growth rates match, terminal cash-flow timing, monotonicity in the required return, and filing-vintage arithmetic. Figures are generated from these functions and inspected visually.
+Eighteen tests cover the cash margin decomposition, return arithmetic, source denominator consistency, covariance identities, portfolio endpoints, admissible valuation domains, the one-stage/two-stage equivalence when growth rates match, terminal cash-flow timing, monotonicity in the required return, and filing-vintage arithmetic. Figures are generated from these functions and inspected visually.
 
 The tests establish implementation behavior. Filing checks establish the annual input transcription against the identified statements. Neither validates the legacy market input history, a clinical forecast, or a causal claim. The research avoids Sharpe-ratio rankings, an efficient-frontier investment recommendation, and statistical significance claims because the available evidence does not support their required assumptions. Proposed extensions appear in the main paper.
 

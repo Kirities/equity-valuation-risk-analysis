@@ -18,7 +18,7 @@
 
 | 图表 | 描述与解释 | 数值替代 |
 |---|---|---|
-| [收益衡量](../../figures/return-audit.svg) | 两个面板将源表带斜线收益与实色重算收益并列。NVO 分母修正影响若干值，尤其是 2022Q4；LLY 在舍入内一致。每股八条季度输入，仍是未独立核验的行情代理。 | [十六条原报与重算记录](../../results/recomputed_quarterly.csv) |
+| [收益衡量](../../figures/return-audit.svg) | 两个面板将源表带斜线收益与实色重算收益并列。NVO 分母修正影响若干值，尤其是 2022Q4；LLY 在舍入内一致。两只股票各八条季度记录，另见[日行情比对](references.md)。 | [十六条原报与重算记录](../../results/recomputed_quarterly.csv) |
 | [组合敏感性](../../figures/portfolio-sensitivity.svg) | 三类线型对比样本相关性与相关性为零、一的假设，另用两点标记 50/50 和 80/20 配置。纵轴是季度样本标准差，不是回撤、预期损失或预测区间。 | [组合曲线](../../results/portfolio_curves.csv)，筛选相关系数 0、样本值和 1 |
 | [Gordon 敏感性](../../figures/gordon-sensitivity.svg) | 实线、虚线、点线分别表示必要收益率 8%、10%、12% 下的增长敏感性。下一期股息为一。图示保留必要收益率与增长至少相差 0.5 个百分点的部分，比数学适用域 r > g 更窄。 | [单阶段估值曲线](../../results/gordon_curves.csv) |
 

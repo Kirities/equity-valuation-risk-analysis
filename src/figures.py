@@ -36,7 +36,7 @@ def _draw():
         ax.spines[["top", "right"]].set_visible(False)
     axes[0].legend(fontsize=8, loc="upper left")
     fig.suptitle("Return calculation audit | 2022-2023")
-    fig.supxlabel("Source-record inputs; historical prices and dividends remain independently unvalidated", fontsize=9)
+    fig.supxlabel("Source-record inputs. See the market comparison for price and dividend differences.", fontsize=9)
     save(fig, "return-audit")
 
     fig, ax = plt.subplots(figsize=(8.8, 4.8), layout="constrained")

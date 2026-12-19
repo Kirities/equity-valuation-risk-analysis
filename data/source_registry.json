@@ -1,5 +1,5 @@
 {
-  "checked_on": "2026-11-05",
+  "checked_on": "2026-12-19",
   "NVO_AR2023": {
     "title": "Novo Nordisk Annual Report 2023",
     "url": "https://www.sec.gov/Archives/edgar/data/353278/000162828024002635/nvo-20231231_d2.htm",
@@ -16,6 +16,6 @@
     "title": "User-supplied 2024 research source",
     "sha256": "5ba30a1a20ec1cd03599be1fd65d41d6ca8dda1d62b45e5479772e245fea0b3e",
     "locations": ["Physical PDF pages 10 and 11"],
-    "basis": "Visually transcribed open-to-close quarterly inputs; market prices and cash-dividend payment histories not independently validated"
+    "basis": "Visually transcribed open-to-close quarterly inputs; see results/market_comparison.txt for a separate daily vendor reconstruction and discrepancies"
   }
 }

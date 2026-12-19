@@ -161,15 +161,15 @@
         159.9946
       ],
       "svg_viewbox": "0 0 872.39952 310.79952",
-      "png_bytes": 99231,
-      "svg_bytes": 62740,
+      "png_bytes": 100334,
+      "svg_bytes": 63416,
       "data": [
         "results/recomputed_quarterly.csv"
       ],
       "data_sha256": {
         "results/recomputed_quarterly.csv": "dc18cf7f85eb8faf900fa96072c2b5765b613dae2b0025486a66fd6bbfb90100"
       },
-      "svg_sha256": "6ebd529cbf94042e0eb4ece88ecaf6c83ccfd912b49375bbc63febc51eb2f22b",
+      "svg_sha256": "debe21dcd7a341a2fc9f5764661352b727a70bc45a6b7172371e0088442809f8",
       "kind": "computed display"
     },
     {

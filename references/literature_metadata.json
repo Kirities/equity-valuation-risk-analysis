@@ -3,7 +3,7 @@
     "id": "Markowitz1952",
     "doi": "10.1111/j.1540-6261.1952.tb01525.x",
     "metadata_endpoint": "https://api.crossref.org/works/10.1111/j.1540-6261.1952.tb01525.x",
-    "checked_on": "2026-11-05",
+    "checked_on": "2026-12-18",
     "title": "Portfolio Selection",
     "registered_title": "PORTFOLIO SELECTION*",
     "author": [
@@ -36,14 +36,14 @@
     },
     "title_normalization": "Remove footnote marker and normalize capitalization",
     "verification_scope": "Crossref bibliographic metadata retrieved and checked; no full-text or human-review certification",
-    "publisher_check": "Wiley page returned HTTP 403 during this refresh; Crossref issue fields support the bibliography"
+    "publisher_check": "Wiley landing record viewed. Issue metadata checked against Crossref."
   },
   {
     "id": "DeMiguel2009",
     "doi": "10.1093/rfs/hhm075",
     "metadata_endpoint": "https://api.crossref.org/works/10.1093/rfs/hhm075",
-    "checked_on": "2026-11-05",
-    "title": "Optimal Versus Naive Diversification: How Inefficient is the 1/\n                    <i>N</i>\n                    Portfolio Strategy?",
+    "checked_on": "2026-12-18",
+    "title": "Optimal Versus Naive Diversification: How Inefficient is the 1/N Portfolio Strategy?",
     "registered_title": "Optimal Versus Naive Diversification: How Inefficient is the 1/\n                    <i>N</i>\n                    Portfolio Strategy?",
     "author": [
       {
@@ -81,7 +81,7 @@
         ]
       ]
     },
-    "title_normalization": "None",
+    "title_normalization": "Remove HTML italics and internal line breaks",
     "verification_scope": "Crossref bibliographic metadata retrieved and checked; no full-text or human-review certification",
     "publisher_check": "Oxford publisher page checked: May 2009 issue; online-first date 3 December 2007"
   }

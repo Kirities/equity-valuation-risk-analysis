@@ -22,7 +22,7 @@ Pooling 2021–2023 amounts within each firm puts Novo Nordisk’s cash margin a
 | How much value rests on the distant future? | Two-stage dividend valuation, terminal contribution, discount-rate and growth shocks | In the normalized base scenario, 76.2% of value lies in the terminal component; a 100 bp increase in the required return reduces value by 13.1%. |
 | How robust is diversification within a shared industry? | Sample covariance, correlation stress, and leave-one-quarter-out allocation estimates | The equal-weight proxy reduces sample volatility, but the estimated minimum-variance NVO weight ranges from 14.0% to 69.7% after deleting one quarter. |
 
-The valuation results are hypothetical normalized scenarios, not company price targets. Quarterly return results remain conditional on legacy inputs whose price and dividend histories have not been independently reconstructed. Annual financial inputs were checked against the companies' 2023 filings. The [data guide](docs/en/data-guide.md) makes these evidence distinctions explicit.
+The valuation results are hypothetical normalized scenarios, not company price targets. Quarterly return results remain conditional on legacy inputs after a [daily market comparison](docs/en/references.md) identified two price discrepancies above half a cent and a different NVO dividend schedule. Annual financial inputs were checked against the companies' 2023 filings. The [data guide](docs/en/data-guide.md) makes these evidence distinctions explicit.
 
 ## Financial-statement comparison
 

@@ -20,7 +20,7 @@ Page numbers below are physical PDF pages. The uploaded source is preserved loca
 
 ## Evidence classes
 
-**Supplied:** displayed opening/closing prices, dividend amounts, reported returns, and source-page locators. These are not independently verified historical observations.
+**Supplied:** displayed opening/closing prices, dividend amounts, reported returns, and source-page locators. The [daily reconstruction](references.md) identifies two material price differences and eight NVO dividend discrepancies.
 
 **Computed:** corrected returns, means, sample SDs, paired correlation, fixed-weight portfolio summaries, and agreement with the covariance formula. These can be reproduced from the included CSV.
 
@@ -28,10 +28,10 @@ Page numbers below are physical PDF pages. The uploaded source is preserved loca
 
 **Illustrative:** Gordon sensitivity and alternative correlation curves. No company forecasts or synthetic market series are presented as historical data.
 
-**Not completed:** independent market-data reconstruction, validated beta/CAPM estimates, accounting-based relative valuation, causal attribution, out-of-sample backtesting, and statistical inference.
+**Outside the model:** validated beta/CAPM estimates, accounting-based relative valuation, causal attribution, out-of-sample backtesting, and statistical inference.
 
 ## Initial-edition verification record
 
 The publication run regenerated `results/recomputed_quarterly.csv`, `results/summary.json`, and three figures in both PNG and SVG; eight financial checks passed. The checks include a known holding-period example, a material source correction, invalid Gordon domains, independent portfolio covariance identities, and cross-company denominator consistency. They establish arithmetic behavior, not the authenticity of market inputs. Figure images were reviewed for readable labels and correct scenario/evidence descriptions.
 
-The expanded edition adds seven checks, bringing the current total to fifteen, and five new analytical figures. See the [methods supplement](methodology.md) for the current verification scope.
+The current edition includes 18 tests and nine analytical figures. See the [methods supplement](methodology.md) for the current verification scope.
