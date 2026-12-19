@@ -46,6 +46,28 @@ The valuation results are hypothetical normalized scenarios, not company price t
 
 Growth is measured within each company's reporting currency; DKK and USD revenue amounts are not compared directly. The ratios preserve reported IFRS and US GAAP treatments rather than claiming complete accounting harmonization. Sources: [Novo Nordisk 2023 report](https://www.sec.gov/Archives/edgar/data/353278/000162828024002635/nvo-20231231_d2.htm), [Lilly 2023 Form 10-K](https://www.sec.gov/Archives/edgar/data/59478/000005947824000065/lly-20231231.htm).
 
+## Operating cash flow and capacity for expansion
+
+A change in margin can conceal an increase in the amount available to finance the next project. In 2023 Novo Nordisk generated DKK 30,021 million more operating cash than in 2022. Additional tangible investment absorbed DKK 13,660 million of the increase. This left DKK 16,361 million more after those outlays, even though the proportion of sales left over fell. For Lilly, operating cash fell USD 3,345.6 million while investment rose USD 1,593.3 million. The two movements reinforced each other. Even a complete reversal of the increase in physical spending would have restored less than a third of the lost cash surplus.
+
+The [annual accounts](data/annual_financials.csv) also support a simple test of the margin of safety around physical investment. Hold spending at its 2023 level and ask how far operating cash can fall before it ceases to cover that amount. The answer is about 76% at Novo Nordisk and 19% at Lilly. A common 20% decline crosses that threshold for Lilly by USD 55.52 million. Whether that gap requires external financing depends on other commitments and the resources already on hand.
+
+The income statements reveal a different tension. Lilly's gross margin moved closer to Novo Nordisk's between 2022 and 2023, but its research expense rose faster relative to sales. After subtracting recurring research from gross profit the two companies remained about 18.7 percentage points apart relative to sales in both years. Further down Lilly's income statement, the increase in acquired research charges absorbed nearly all of the growth in that intermediate balance. The [paper](docs/en/research-note.md) reconciles these changes with reported net income and separates them from the timing of cash payments.
+
+## Growth duration and the dividend base
+
+Consider two ways a successful launch might affect distributions. It could generate an unusually high payment in one year, followed by a return to the previous path. Or it could raise the starting level for every payment that follows. In the standardized dividend model both cases can produce exactly the same payment in year six. The difference in present value is substantial.
+
+With a current dividend of one, five years of 15% growth, subsequent growth of 3% and a required return of 10%, raising year six growth to 15% for that payment alone adds about 0.14 to value. Keeping the higher base for all subsequent payments adds about 2.14 in total. Evidence about the persistence of income after a launch carries most of the weight in this comparison. A shorter product cycle can still support long-lived distributions if replacement projects arrive in time and earn enough to cover their cost.
+
+Discounting gives another way to read the [valuation results](results/valuation_decomposition.csv). Under the same assumptions about 39.5% of value is attributable to payments beyond year fifteen. A permanent 25% impairment starting then removes almost a tenth of value. The same impairment beginning ten years later costs about half as much. These dates serve as common horizons for comparing timing assumptions across scenarios.
+
+## Weight precision and risk reduction
+
+The estimated minimum occurs near a 52% holding in Novo Nordisk. Equal weights raise quarterly standard deviation by about **0.006 percentage points** relative to that minimum. By comparison, moving from Novo Nordisk alone to equal weights lowers measured volatility by about 2.75 percentage points. Introducing a second position accounts for nearly all of the observed improvement.
+
+The [quarterly observations](results/recomputed_quarterly.csv) help explain why the estimated weights still move so far. In the second quarter of 2023 both stocks gained, yet Novo Nordisk earned less than its sample average while Lilly earned substantially more. Removing that pair eliminates a negative contribution to covariance and a large contribution to Lilly's variance. The estimated Novo Nordisk weight drops to 14%, while equal-weight volatility changes by less than a tenth of a percentage point. The instability concerns which position appears safer relative to the other. It can coexist with a fairly stable estimate of the risk of their average in that particular deletion.
+
 ## Read the project
 
 | Material | What it develops |

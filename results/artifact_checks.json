@@ -1,7 +1,7 @@
 {
   "scope": "Automated local artifact checks; not independent validation of financial inputs or scientific conclusions",
   "document_count": 18,
-  "local_link_count": 222,
+  "local_link_count": 236,
   "row_counts": {
     "cash_bridge.csv": 7,
     "financial_metrics.csv": 6,

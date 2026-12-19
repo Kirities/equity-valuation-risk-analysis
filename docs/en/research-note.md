@@ -107,6 +107,38 @@ Pooling the three years yields margins of 36.09% and 13.83%. Omitting one year a
 
 For the three years combined, the net margin difference contributes 15.23 percentage points to the cash margin spread. The conversion of earnings to operating cash adds 7.82 points, while tangible investment offsets 0.79. The distinction matters for valuation. A persistent operating advantage can affect the dividend base beyond the explicit forecast period. A temporary release of working capital can lift one year’s cash flow without supporting the same increase in future distributions. [Underlying estimates](../../results/cash_bridge.csv)
 
+### 4.6 The economics of the additional unit of sales
+
+In 2023 the two businesses expanded along different paths even before considering distribution policy. Subtracting cost of sales from revenue and then deducting recurring research expense locates the first divergence. For each additional DKK 100 of annual Novo Nordisk sales relative to 2022, cost of sales absorbed DKK 13.23 and research absorbed another DKK 15.18. The increase in gross profit after research amounted to DKK 39,594 million on additional sales of DKK 55,307 million. The equivalent calculation for Lilly yields USD 3,007.7 million on additional sales of USD 5,582.7 million. Of each additional USD 100, cost of sales absorbed only USD 8.10, but research absorbed USD 38.02. The arithmetic uses the [annual statement lines](../../data/annual_financials.csv) in each reporting currency.
+
+These differences change the interpretation of gross margin expansion. Lilly retained a higher fraction of incremental revenue at the gross profit line, even though its average gross margin was lower. A business starting with a lower average can close the gap quickly when the additional revenue carries a much smaller cost share. Between 2022 and 2023 the gross margin lead of Novo Nordisk narrowed from 7.15 to 5.36 points. Over the same interval the research intensity gap in Lilly's direction increased from 11.60 to 13.32 points. The two movements almost canceled. Gross profit less recurring research as a fraction of revenue was about 18.7 points higher at Novo Nordisk in both years. An explanation of the widening net margin gap therefore has to reach beyond these two operating lines.
+
+The increase in Lilly's separately identified acquired research charge of USD 2,891.3 million absorbs about 96% of the increase in gross profit after recurring research. Only USD 116.4 million of that increase remains before changes in other expense and income lines. Net income actually fell by USD 1,004.4 million. A further adverse balance of USD 1,120.8 million thus sits in the remaining reconciliation, including taxes. This calculation compares reported flows through the income statement. Applying a tax rate to the acquisition charge alone would require knowing its deductibility, the jurisdictions involved and the timing of recognition.
+
+Two features of the comparison favor using a bridge in levels alongside ratios. First, current research can support future products, so incremental research divided by incremental sales measures the scale of a commitment relative to expansion, even if the projects have generated no sales. Second, a small change in the denominator can create an extreme ratio. Lilly's sales rose only USD 223 million in 2022 while recurring research rose USD 260.1 million. Taking their ratio as a technological requirement would imply that each additional dollar of sales required more than a dollar of research before any product costs. Project timing offers a simpler reason for the discrepancy. Spending decisions and revenue realization operate on different clocks.
+
+### 4.7 Scale, intensity and the funding of physical expansion
+
+Let sales be $S$ and the cash margin after tangible spending be $m$. The change in the cash surplus can be written exactly as
+
+$$
+\Delta(Sm)=m_{0}\Delta S+S_{1}\Delta m.
+$$
+
+The first term values new sales at the previous year's margin. The second applies the change in margin to the entire current sales base, assigning the interaction between growth and margin to the second term. This ordering answers a specific financing question. How far would growth alone have carried the cash surplus if the prior conversion rate had persisted?
+
+For Novo Nordisk the surplus rose from DKK 66,741 million to DKK 83,102 million. Approximately DKK 20,860 million of additional cash would have accompanied the increase in sales at the prior rate. Margin compression absorbed approximately DKK 4,499 million. The company could therefore increase available cash in absolute terms while allocating a greater fraction of sales to tangible assets. The underlying operating inflow increased by DKK 30,021 million. Of that increase DKK 13,660 million, or about 46%, went to incremental tangible spending. Growth in the numerator of the coverage ratio was substantial even as the ratio fell.
+
+Lilly's corresponding surplus fell from USD 5,731.4 million to USD 792.5 million. Growth at constant margin would have contributed approximately USD 1,121 million, leaving an adverse margin effect of about USD 6,060 million. In statement amounts, the decline combines a USD 3,345.6 million fall in operating inflow with a USD 1,593.3 million increase in tangible spending. Even freezing expenditure at its earlier level leaves a surplus of only USD 2,385.8 million. This one-line counterfactual holds the operating inflow fixed. Its practical purpose is to gauge the largest improvement available from reversing that year's increase in physical investment alone. The feasibility of doing so depends on existing contracts and the production plans behind the investment.
+
+Coverage also admits a reverse stress calculation. At unchanged spending the proportional decline in operating cash that would exhaust the surplus is $1-K/C$, where $K$ denotes tangible investment and $C$ operating cash flow. In 2023 this threshold was 76.3% for Novo Nordisk and 18.7% for Lilly. A common 20% decline would leave DKK 61,320.4 million at the former and a shortfall of USD 55.52 million at the latter. The scale of any financing response also depends on cash balances and access to borrowing. The zero crossing identifies when operations alone cease to cover this particular outlay. Other commitments can require funding well before that point.
+
+### 4.8 Sensitivity to annual weights
+
+A pooled margin treats each unit of sales within a currency as an observation. A calendar average instead treats each year as a comparable episode. The distinction is material when one business grows faster, since the firms then enter the pooled comparison with different effective exposure to the final year. Sales in 2023 account for about 42.2% of Novo Nordisk's total and 37.5% of Lilly's. The former places more weight on a year in which its margin was close to the three-year level. The latter gives extra weight to a year in which its margin was unusually low.
+
+Averaging the annual gaps gives 21.42 points, compared with 22.26 under sales weighting. The 0.84 point difference is small relative to the 17.87 points separating the final year from the pooled first two years. The main source of sensitivity is the inclusion of a year with substantially different cash generation. Reweighting the same three years has a smaller effect. For a financing history, sales weighting preserves the ratio of aggregate cash to aggregate activity. For a comparison of annual operating environments, common calendar weights remove the asymmetry in exposure. Both calculations place the annual 2023 spread well above the central comparison.
+
 ## 5. Valuation duration: the importance of distant cash flows
 
 ### 5.1 A two-stage specification
@@ -137,6 +169,34 @@ The terminal component accounts for 76.25% of base value. A local finite-differe
 *Figure 4. Hypothetical two-stage dividend scenarios. The left panel varies terminal growth and required return while retaining 15% early growth; the right decomposes selected values. None is a company target price.*
 
 This model explains why strong near-term sales growth is insufficient to determine valuation resilience. Two investments with similar current operating performance can carry different exposure to distant assumptions. It also clarifies why lowering growth without adjusting reinvestment or payout policy is a sensitivity experiment rather than a fully specified corporate forecast. A company-level model would need consistent earnings, investment, payout, and financing paths.
+
+### 5.3 Timing of terminal dividends
+
+The terminal share depends partly on where the analyst draws a line. Extending the explicit schedule to year fifteen while continuing to grow dividends at 3% after year five moves ten payments from the terminal component into the explicit component. The sum stays fixed. This observation suggests a more informative timing question. How much of today's price would disappear if all distributions ceased after a specified calendar date?
+
+In the stable phase successive discounted dividends form a geometric progression with ratio $q=(1+g_T)/(1+r)$. The fraction of the original terminal component remaining after another $k$ payments is $q^k$. With the base inputs, 51.81% of the terminal component lies beyond year fifteen and 26.85% beyond year twenty-five. These are approximately 39.5% and 20.5% of total value, respectively. Even a detailed fifteen-year product plan would leave almost two fifths of normalized value exposed to the ability to sustain distributions after the plan ends. The interpretation concerns the continuing enterprise. It is possible to sustain dividends through a succession of distinct products, each with a substantially shorter commercial life.
+
+This calculation also prices a permanent loss beginning on a specified date. A one-quarter reduction in all dividends after year fifteen, leaving earlier payments intact, removes about 9.9% of initial value. Deferring the same impairment by a decade reduces the loss to about 5.1%. Both examples keep the discount rate unchanged. They illustrate the importance of replacement timing in a portfolio of products. A failure to replace an expiring income stream has a different present cost depending on how much of the transition period remains available for research, licensing or investment.
+
+### 5.4 The value of one additional year of rapid growth
+
+Changing the date of the economic transition alters the payments themselves. Write $a=(1+g_H)/(1+r)$ and $B=(1+g_T)/(r-g_T)$. In current dividend units, value at a horizon of $N$ is the sum of the first $N$ powers of $a$ plus $a^N B$. Subtracting adjacent horizons gives
+
+$$
+P(N+1)-P(N)=a^N\frac{g_H-g_T}{r-g_T}.
+$$
+
+The expression accounts for a higher dividend in the additional year and for every subsequent distribution inheriting a higher base. It vanishes when the two growth rates coincide, as it must when the transition has no economic content. At the base rates, normalized values for four, five and six rapid-growth years are 22.05, 24.10 and 26.24. Extending from five to six years adds about 8.9% to value. A company forecast would have to identify the incremental expenditure required to earn this extension. The extra 2.14 dividend units measure the gross present benefit available to cover that cost if distribution growth can otherwise be held intact.
+
+A temporary demand surge illustrates why persistence matters. Raising only year six's payment from the stable path to the rapid path adds $(1.15)^5(0.15-0.03)/(1.10)^6$, about 0.14 current dividend units. Subsequent payments then rejoin the original path. Most of the 2.14 gain from an extra growth year comes from maintaining a higher level after that year. Clinical or commercial evidence capable of explaining one large payment would leave most of the valuation difference unresolved. A durable shift in the number of treated patients, realized pricing or supply capacity would have to survive competition and the cost of maintaining that position.
+
+### 5.5 The two sources of interest rate sensitivity
+
+Differentiating the discounted terminal component gives its proportional sensitivity as $N/(1+r)+1/(r-g_T)$. The first term measures the discount applied to a claim delivered at the end of year five. The second measures repricing of the claim at that date as the capitalization spread changes. At the base rates these terms are 4.55 and 14.29 years. Multiplying their sum by the terminal weight gives 14.36 years of the overall 15.03. The five explicit payments together contribute about 0.67 years, obtained by weighting each payment's $t/(1+r)$ by its share of initial value.
+
+A local change of one basis point in the required return thus has a first-order effect of roughly 0.15% on value. Scaling that result by one hundred gives a larger decline than the exact 13.14% loss at 11%. Each positive payment has positive second derivative with respect to the rate. The slope becomes less negative as the rate rises, which explains why a linear approximation overstates the decline. A rate cut of equal size works in the opposite direction and produces a larger absolute gain than the loss from a rate increase.
+
+The spread captures only part of this exposure. Suppose the required return and stable growth both rise by one percentage point. Their difference remains seven points, but the explicit payments receive a heavier discount and the terminal numerator increases by a factor of $1.04/1.03$. The discounted terminal component changes by the combined factor $(1.04/1.03)(1.10/1.11)^5$, approximately 0.965. Even perfect co-movement in these two rates leaves the earlier growth phase exposed. A consistent nominal forecast would also have to address how inflation affects early distributions and the capital needed to sustain them.
 
 ## 6. Realized return proxies and the scope for diversification
 
@@ -175,6 +235,35 @@ The long-only sample minimum-variance NVO weight is 52.08%. Re-estimating the co
 *Figure 5. Left: covariance-regime stress with marginal volatilities fixed. Right: minimum-variance NVO allocations obtained after deleting the indicated quarter. Each deletion uses seven paired observations.*
 
 The result separates two propositions. Diversification may reduce sample risk, while a highly precise estimated optimal allocation remains fragile. Covariance estimation alone is enough to generate this instability; introducing estimated means into a maximum-Sharpe or mean-variance problem would add another source of estimation risk. With this sample, it is more informative to report sensitivity than to present a sharply specified allocation as a general recommendation.
+
+### 7.3 The cost of moving away from the variance minimum
+
+The wide range of weights has an economic interpretation only in conjunction with the shape of the variance curve. Write the return as $R_L+wX$, where $X=R_N-R_L$ measures the payoff from replacing a unit of Lilly exposure with Novo Nordisk. Expanding the variance gives a constant plus twice the covariance of $R_L$ and $X$ times the weight, plus the variance of $X$ times the squared weight. Completing the square yields
+
+$$
+s_p^2(w)-s_p^2(w^*)=s_X^2(w-w^*)^2,\qquad
+w^*=-\frac{\operatorname{Cov}(R_L,X)}{s_X^2}.
+$$
+
+The equality uses the unconstrained minimum, which lies inside the feasible interval here. It separates the estimated location of the best weight from the risk penalty for a miss. A large movement in the minimum can matter little if the return difference varies little. Conversely, the same miss can be expensive when the securities often move far apart. This distinction survives a change of units as long as the variance and the reported risk penalty use the same scale.
+
+Using the [eight paired returns](../../results/recomputed_quarterly.csv) in percentage points gives a sample variance of the difference of 277.59 squared points. Moving 2.08 percentage points in weight from the estimated minimum to equal weights adds about 0.12 squared points to quarterly variance. Converting back to standard deviation gives an increase of just 0.006 percentage points, or roughly six tenths of a basis point. The small gain from fitting weights precisely contrasts with the drop of roughly 2.75 percentage points in standard deviation between holding Novo Nordisk alone and holding the equal mix. In these observations, introducing the second exposure accounts for almost the entire improvement available to a variance minimizer.
+
+One can invert the equation to express an allocation tolerance in units of risk. A limit of one additional squared percentage point of variance allows about six percentage points on either side of the optimum. This illustrative interval is set by a chosen risk budget. It answers how far the weight could move with the estimated covariance matrix held fixed. The deletion exercise changes the matrix itself. A tolerance interval defined by one estimated objective and a range of optima under different objectives answer separate questions, even though both can be drawn on the same horizontal axis.
+
+### 7.4 Opposing contributions from two quarters
+
+The [deletion results](../../results/leave_one_out.csv) identify 2022 Q4 and 2023 Q2 as the observations associated with the highest and lowest remaining Novo Nordisk weights. In the former quarter the two proxies rose by 34.02% and 21.87%, respectively. Both exceeded their sample means, with a particularly large departure for Novo Nordisk. Removing this quarter eliminates a positive contribution to covariance and a large contribution to Novo Nordisk variance. The remaining mix favors Novo Nordisk at 69.68% and equal-weight volatility falls to 8.08%.
+
+In 2023 Q2 Novo Nordisk gained 2.85% while Lilly gained 36.96%. Both gains were positive, yet their deviations from the sample means had opposite signs. The observation therefore contributes negatively to covariance. Removing it raises correlation to 0.550 while eliminating a large part of Lilly's measured variability. The resulting minimum assigns only 14.01% to Novo Nordisk. Equal-weight volatility, by contrast, moves to 10.29%, close to the original estimate. The weights can change sharply when a quarter alters the relative variances without doing much to the variability of the average.
+
+The role of centering can be made explicit. If the full sample has size $n$ and centered cross-product sum $S$, deleting pair $i$ reduces that sum by $n/(n-1)$ times the product of its two full-sample deviations. The multiplier accounts for re-estimating both means. The remaining covariance divides the new sum by $n-2$. The corresponding variance calculations replace the cross-product by each squared deviation. Thus a quarter with unusually high returns for both securities can increase estimated risk for the combined position, while a quarter with a positive return on both securities can still contribute to measured diversification. Sorting by the signs of raw returns alone fails to distinguish these cases.
+
+### 7.5 Common shocks and the return difference
+
+An additive shock shared equally by the two securities cancels from $X$. If it is also uncorrelated with the original pair, it adds the same variance to every fully invested portfolio. The minimum stays at the same weight even as the attainable level of risk rises. This mechanism differs from raising correlation at fixed marginal volatility. In the latter experiment the variance of $X$ falls as covariance increases, directly changing the curvature of the optimization problem.
+
+The distinction is important for interpreting a market-wide repricing of long-duration cash flows. If both companies had the same proportional sensitivity to a common rate innovation, the associated component of quarterly variance would survive any reallocation between them. Differences in distribution timing could instead give them different sensitivities. The return difference would then contain some of the rate shock and its covariance with each security would affect the optimal weight. Identifying which case applies requires firm-specific estimates of future distributions and observations of the shocks. The normalized dividend experiment provides a possible channel for shared exposure while leaving the empirical size of that channel open.
 
 ## 8. Discussion: connecting the three research layers
 
